@@ -1271,26 +1271,6 @@
     "v": 1
   },
   {
-    "id": 197,
-    "slug": "china-hi-tech-fair-2026",
-    "name": "China Hi-Tech Fair (CHTF 高交会)",
-    "city": "Shenzhen",
-    "country": "China",
-    "lat": 22.7001,
-    "lng": 113.7749,
-    "start": "2026-11-26",
-    "end": "2026-11-28",
-    "tier": "mega",
-    "topics": [
-      "general-tech",
-      "ai",
-      "startup-vc"
-    ],
-    "source": "manual",
-    "url": "https://www.chtf.com/",
-    "v": 1
-  },
-  {
     "id": 198,
     "slug": "semicon-china-2027",
     "name": "SEMICON China",
