@@ -3850,5 +3850,96 @@
     "source": "startupstash",
     "url": "https://www.devoxx.fr/",
     "v": 1
+  },
+  {
+    "id": 490,
+    "slug": "digital-asset-summit-nyc-2027",
+    "name": "Digital Asset Summit NYC",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-03-30",
+    "end": "2027-04-01",
+    "tier": "notable",
+    "topics": [
+      "crypto",
+      "fintech"
+    ],
+    "source": "startupstash",
+    "url": "https://blockworks.com/event/digital-asset-summit-nyc",
+    "v": 1
+  },
+  {
+    "id": 491,
+    "slug": "pycon-de-pydata-2027",
+    "name": "PyCon DE & PyData",
+    "city": "Heidelberg",
+    "country": "Germany",
+    "lat": 49.3988,
+    "lng": 8.6724,
+    "start": "2027-04-19",
+    "end": "2027-04-24",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://pycon.de/",
+    "v": 1
+  },
+  {
+    "id": 492,
+    "slug": "btc-prague-2027",
+    "name": "BTC Prague",
+    "city": "Prague",
+    "country": "Czechia",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "start": "2027-05-06",
+    "end": "2027-05-08",
+    "tier": "notable",
+    "topics": [
+      "crypto"
+    ],
+    "source": "startupstash",
+    "url": "https://btcprague.com/",
+    "v": 1
+  },
+  {
+    "id": 493,
+    "slug": "nordic-game-2027",
+    "name": "Nordic Game",
+    "city": "Malmö",
+    "country": "Sweden",
+    "lat": 55.605,
+    "lng": 13.0038,
+    "start": "2027-05-25",
+    "end": "2027-05-28",
+    "tier": "notable",
+    "topics": [
+      "gaming"
+    ],
+    "source": "startupstash",
+    "url": "https://nordicgame.com/",
+    "v": 1
+  },
+  {
+    "id": 494,
+    "slug": "ndc-oslo-2027",
+    "name": "NDC Oslo",
+    "city": "Oslo",
+    "country": "Norway",
+    "lat": 59.9139,
+    "lng": 10.7522,
+    "start": "2027-05-31",
+    "end": "2027-06-04",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://ndcoslo.com/",
+    "v": 1
   }
 ]
