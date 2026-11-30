@@ -3905,5 +3905,77 @@
     "source": "startupstash",
     "url": "https://ndcoslo.com/",
     "v": 1
+  },
+  {
+    "id": 495,
+    "slug": "sxsw-london-2027",
+    "name": "SXSW London",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-05-24",
+    "end": "2027-05-29",
+    "tier": "major",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "dealroom",
+    "url": "https://www.sxswlondon.com/",
+    "v": 1
+  },
+  {
+    "id": 496,
+    "slug": "superreturn-north-america-2027",
+    "name": "SuperReturn North America",
+    "city": "Hollywood",
+    "country": "United States",
+    "lat": 26.0112,
+    "lng": -80.1495,
+    "start": "2027-02-01",
+    "end": "2027-02-03",
+    "tier": "major",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://informaconnect.com/superreturn-north-america/",
+    "v": 1
+  },
+  {
+    "id": 497,
+    "slug": "the-pragmatic-summit-2027",
+    "name": "The Pragmatic Summit",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-02-10",
+    "end": "2027-02-10",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "techmeme",
+    "url": "https://www.pragmaticsummit.com/",
+    "v": 1
+  },
+  {
+    "id": 498,
+    "slug": "ai-council-2027",
+    "name": "AI Council",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-03-23",
+    "end": "2027-03-24",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "dealroom",
+    "url": "https://aicouncil.com/",
+    "v": 1
   }
 ]
