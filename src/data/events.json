@@ -2781,24 +2781,6 @@
     "v": 1
   },
   {
-    "id": 417,
-    "slug": "binance-blockchain-week-bangkok-2026",
-    "name": "Binance Blockchain Week Bangkok",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "lat": 13.7563,
-    "lng": 100.5018,
-    "start": "2026-11-28",
-    "end": "2026-11-29",
-    "tier": "notable",
-    "topics": [
-      "crypto"
-    ],
-    "source": "techmeme",
-    "url": "https://www.binanceblockchainweek.com/event/Bangkok2026/Home",
-    "v": 1
-  },
-  {
     "id": 421,
     "slug": "qcon-ai-new-york-2026",
     "name": "QCon AI New York",
@@ -2888,24 +2870,6 @@
     ],
     "source": "techmeme",
     "url": "https://gdconf.com/",
-    "v": 1
-  },
-  {
-    "id": 431,
-    "slug": "dreamhack-stockholm-2026",
-    "name": "DreamHack Stockholm",
-    "city": "Stockholm",
-    "country": "Sweden",
-    "lat": 59.3293,
-    "lng": 18.0686,
-    "start": "2026-11-27",
-    "end": "2026-11-29",
-    "tier": "major",
-    "topics": [
-      "gaming"
-    ],
-    "source": "techmeme",
-    "url": "https://dreamhack.com/stockholm/",
     "v": 1
   },
   {
