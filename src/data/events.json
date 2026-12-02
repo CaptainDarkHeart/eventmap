@@ -3977,5 +3977,115 @@
     "source": "dealroom",
     "url": "https://aicouncil.com/",
     "v": 1
+  },
+  {
+    "id": 499,
+    "slug": "fosdem-2027",
+    "name": "FOSDEM",
+    "city": "Brussels",
+    "country": "Belgium",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "start": "2027-01-30",
+    "end": "2027-01-31",
+    "tier": "major",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://fosdem.org/2027/",
+    "v": 1
+  },
+  {
+    "id": 500,
+    "slug": "ai-infra-summit-2027",
+    "name": "AI Infra Summit",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": 37.3382,
+    "lng": -121.8863,
+    "start": "2027-08-30",
+    "end": "2027-09-02",
+    "tier": "major",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "dealroom",
+    "url": "https://www.ai-infra-summit.com/",
+    "v": 1
+  },
+  {
+    "id": 501,
+    "slug": "signal-week-2027",
+    "name": "Signal Week (formerly Paris Blockchain Week)",
+    "city": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "start": "2027-07-06",
+    "end": "2027-07-07",
+    "tier": "major",
+    "topics": [
+      "crypto",
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.signalweek.com/",
+    "v": 1
+  },
+  {
+    "id": 502,
+    "slug": "shoptalk-spring-2027",
+    "name": "Shoptalk Spring",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "start": "2027-03-22",
+    "end": "2027-03-24",
+    "tier": "major",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "techmeme",
+    "url": "https://spring.shoptalk.com/",
+    "v": 1
+  },
+  {
+    "id": 503,
+    "slug": "q2b-chicago-2026",
+    "name": "Q2B Chicago",
+    "city": "Chicago",
+    "country": "United States",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "techmeme",
+    "url": "https://q2b.qcware.com/",
+    "v": 1
+  },
+  {
+    "id": 504,
+    "slug": "proof-of-talk-abu-dhabi-2026",
+    "name": "Proof of Talk Abu Dhabi",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "lat": 24.4539,
+    "lng": 54.3773,
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "tier": "notable",
+    "topics": [
+      "crypto"
+    ],
+    "source": "dealroom",
+    "url": "https://proofoftalk.io/",
+    "v": 1
   }
 ]
