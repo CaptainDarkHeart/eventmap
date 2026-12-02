@@ -4029,5 +4029,25 @@
     "source": "manual",
     "url": "https://nordeep.com",
     "v": 1
+  },
+  {
+    "id": 506,
+    "slug": "southstart-2027",
+    "name": "SOUTHSTART",
+    "city": "Adelaide",
+    "country": "Australia",
+    "lat": -34.9282,
+    "lng": 138.5999,
+    "start": "2027-03-17",
+    "end": "2027-03-18",
+    "tier": "notable",
+    "topics": [
+      "startup-vc",
+      "ai",
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.southstart.co",
+    "v": 1
   }
 ]
