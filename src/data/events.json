@@ -4011,5 +4011,23 @@
     "source": "dealroom",
     "url": "https://proofoftalk.io/",
     "v": 1
+  },
+  {
+    "id": 505,
+    "slug": "nordeep-2027",
+    "name": "NORDEEP 2027",
+    "city": "Espoo",
+    "country": "Finland",
+    "lat": 60.205,
+    "lng": 24.656,
+    "start": "2027-10-06",
+    "end": "2027-10-07",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://nordeep.com",
+    "v": 1
   }
 ]
