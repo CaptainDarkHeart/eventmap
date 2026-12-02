@@ -1439,25 +1439,6 @@
     "v": 1
   },
   {
-    "id": 229,
-    "slug": "highload-plus-plus-2026",
-    "name": "HighLoad++",
-    "city": "Moscow",
-    "country": "Russia",
-    "lat": 55.6961,
-    "lng": 37.3571,
-    "start": "2026-11-30",
-    "end": "2026-12-01",
-    "tier": "major",
-    "topics": [
-      "dev-eng",
-      "ai"
-    ],
-    "source": "manual",
-    "url": "https://highload.ru/moscow/2026",
-    "v": 1
-  },
-  {
     "id": 230,
     "slug": "teamlead-conf-2026",
     "name": "TeamLead Conf",
@@ -1610,25 +1591,6 @@
     ],
     "source": "manual",
     "url": "https://renderatl.com/",
-    "v": 1
-  },
-  {
-    "id": 266,
-    "slug": "reversim-summit-2026",
-    "name": "Reversim Summit",
-    "city": "Tel Aviv",
-    "country": "Israel",
-    "lat": 32.1065,
-    "lng": 34.808,
-    "start": "2026-11-30",
-    "end": "2026-12-01",
-    "tier": "major",
-    "topics": [
-      "dev-eng",
-      "general-tech"
-    ],
-    "source": "manual",
-    "url": "https://summit2026.reversim.com/",
     "v": 1
   },
   {
@@ -2910,25 +2872,6 @@
     "v": 1
   },
   {
-    "id": 438,
-    "slug": "inmerge-innovation-summit-2026",
-    "name": "INMerge Innovation Summit 2026",
-    "city": "Baku",
-    "country": "Azerbaijan",
-    "lat": 40.4093,
-    "lng": 49.8671,
-    "start": "2026-11-30",
-    "end": "2026-12-01",
-    "tier": "notable",
-    "topics": [
-      "startup-vc",
-      "general-tech"
-    ],
-    "source": "manual",
-    "url": "https://www.inmerge.az/",
-    "v": 1
-  },
-  {
     "id": 441,
     "slug": "us-banktech-summit-2026",
     "name": "U.S. BankTech Summit",
@@ -3243,25 +3186,6 @@
     ],
     "source": "manual",
     "url": "https://websummit.com/",
-    "v": 1
-  },
-  {
-    "id": 459,
-    "slug": "ai-dev-nyc-2026",
-    "name": "AI Dev NYC",
-    "city": "New York",
-    "country": "United States",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "start": "2026-11-30",
-    "end": "2026-12-01",
-    "tier": "notable",
-    "topics": [
-      "ai",
-      "dev-eng"
-    ],
-    "source": "techmeme",
-    "url": "https://ai-dev.deeplearning.ai/",
     "v": 1
   },
   {
