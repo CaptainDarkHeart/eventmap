@@ -4069,5 +4069,25 @@
     "source": "manual",
     "url": "https://techrevolutionafrica.org/",
     "v": 1
+  },
+  {
+    "id": 511,
+    "slug": "gitex-nigeria-2027",
+    "name": "GITEX NIGERIA",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://gitexnigeria.ng/",
+    "v": 1
   }
 ]
