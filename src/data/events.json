@@ -4660,5 +4660,61 @@
     "source": "manual",
     "url": "https://www.openfinanceconnect.cl/",
     "v": 1
+  },
+  {
+    "id": 543,
+    "slug": "febraban-tech-2027",
+    "name": "Febraban Tech",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "start": "2027-08-24",
+    "end": "2027-08-26",
+    "tier": "major",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://febrabantech.febraban.org.br/",
+    "v": 1
+  },
+  {
+    "id": 544,
+    "slug": "punta-tech-meetup-2027",
+    "name": "Punta Tech Meetup",
+    "city": "Punta del Este",
+    "country": "Uruguay",
+    "lat": -34.9667,
+    "lng": -54.95,
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.puntameetup.com/",
+    "v": 1
+  },
+  {
+    "id": 545,
+    "slug": "expo-tech-panama-2027",
+    "name": "Expo Tech Panama",
+    "city": "Panama City",
+    "country": "Panama",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "start": "2027-04-06",
+    "end": "2027-04-08",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://www.panacamara.com/eventos/expotech-2027/",
+    "v": 1
   }
 ]
