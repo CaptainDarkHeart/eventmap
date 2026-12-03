@@ -5234,5 +5234,24 @@
     "source": "confstech",
     "url": "https://aiconf.asia",
     "v": 1
+  },
+  {
+    "id": 574,
+    "slug": "nasscom-ntlf-2027",
+    "name": "Nasscom Technology & Leadership Forum (NTLF)",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "start": "2027-02-24",
+    "end": "2027-02-25",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://nasscom.in/ntlf",
+    "v": 1
   }
 ]
