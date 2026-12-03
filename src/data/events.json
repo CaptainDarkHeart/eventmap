@@ -4603,5 +4603,25 @@
     "source": "manual",
     "url": "https://govtech.aventedge.com/",
     "v": 1
+  },
+  {
+    "id": 540,
+    "slug": "gitex-ai-kazakhstan-2027",
+    "name": "GITEX AI Kazakhstan",
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "lat": 43.2389,
+    "lng": 76.8897,
+    "start": "2027-06-08",
+    "end": "2027-06-09",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.gitexcac.com/",
+    "v": 1
   }
 ]
