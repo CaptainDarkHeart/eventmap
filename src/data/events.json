@@ -3995,5 +3995,79 @@
     "source": "manual",
     "url": "https://www.southstart.co",
     "v": 1
+  },
+  {
+    "id": 507,
+    "slug": "gitex-africa-2027",
+    "name": "GITEX AFRICA",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "start": "2027-04-26",
+    "end": "2027-04-28",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://gitexafrica.com/",
+    "v": 1
+  },
+  {
+    "id": 508,
+    "slug": "africa-technology-conference-2027",
+    "name": "The Africa Technology Conference",
+    "city": "Maputo",
+    "country": "Mozambique",
+    "lat": -25.9692,
+    "lng": 32.5732,
+    "start": "2027-06-06",
+    "end": "2027-06-08",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://africatechnologyconference.com/",
+    "v": 1
+  },
+  {
+    "id": 509,
+    "slug": "africa-tech-festival-2027",
+    "name": "Africa Tech Festival",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "start": "2027-11-16",
+    "end": "2027-11-18",
+    "tier": "major",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://africatechfestival.com/",
+    "v": 1
+  },
+  {
+    "id": 510,
+    "slug": "tech-revolution-africa-2027",
+    "name": "Tech Revolution Africa",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "start": "2027-02-25",
+    "end": "2027-02-27",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://techrevolutionafrica.org/",
+    "v": 1
   }
 ]
