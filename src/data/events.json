@@ -4205,5 +4205,150 @@
     "source": "manual",
     "url": "https://www.howtoweb.co",
     "v": 1
+  },
+  {
+    "id": 518,
+    "slug": "global-fintech-fest-2027",
+    "name": "Global Fintech Fest",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "start": "2027-08-31",
+    "end": "2027-09-03",
+    "tier": "major",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.globalfintechfest.com/",
+    "v": 1
+  },
+  {
+    "id": 519,
+    "slug": "indiasoft-2027",
+    "name": "INDIASOFT",
+    "city": "New Delhi",
+    "country": "India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "start": "2027-03-23",
+    "end": "2027-03-25",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.indiasoft.org/",
+    "v": 1
+  },
+  {
+    "id": 520,
+    "slug": "convergence-india-2027",
+    "name": "Convergence India",
+    "city": "New Delhi",
+    "country": "India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "start": "2027-03-23",
+    "end": "2027-03-25",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.convergenceindia.org/",
+    "v": 1
+  },
+  {
+    "id": 521,
+    "slug": "supercomputing-asia-2027",
+    "name": "Supercomputing Asia",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-03-01",
+    "end": "2027-03-04",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://www.nscc.sg/portfolio/item/sca2027/",
+    "v": 1
+  },
+  {
+    "id": 522,
+    "slug": "token2049-singapore-2027",
+    "name": "TOKEN2049 Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-10-06",
+    "end": "2027-10-07",
+    "tier": "major",
+    "topics": [
+      "crypto"
+    ],
+    "source": "manual",
+    "url": "https://www.token2049.com/singapore",
+    "v": 1
+  },
+  {
+    "id": 523,
+    "slug": "japan-it-week-spring-2027",
+    "name": "Japan IT Week Spring",
+    "city": "Tokyo",
+    "country": "Japan",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "start": "2027-04-07",
+    "end": "2027-04-09",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.japan-it.jp/spring/en-gb.html",
+    "v": 1
+  },
+  {
+    "id": 524,
+    "slug": "tech-week-singapore-2027",
+    "name": "Tech Week Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-10-13",
+    "end": "2027-10-14",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://www.singaporetechnologyweek.com/",
+    "v": 1
+  },
+  {
+    "id": 525,
+    "slug": "gisec-global-2027",
+    "name": "GISEC Global",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "start": "2027-05-04",
+    "end": "2027-05-06",
+    "tier": "major",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://gisec.ae/",
+    "v": 1
   }
 ]
