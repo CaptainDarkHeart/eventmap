@@ -54,24 +54,6 @@
     "v": 1
   },
   {
-    "id": 44,
-    "slug": "yc-fall-2026-demo-day",
-    "name": "YC Fall 2026 Demo Day",
-    "city": "San Francisco",
-    "country": "United States",
-    "lat": 37.7749,
-    "lng": -122.4194,
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "tier": "major",
-    "topics": [
-      "startup-vc"
-    ],
-    "source": "dealroom",
-    "url": "https://www.ycombinator.com/demoday",
-    "v": 1
-  },
-  {
     "id": 45,
     "slug": "abu-dhabi-finance-week",
     "name": "Abu Dhabi Finance Week",
@@ -1686,24 +1668,6 @@
     "v": 1
   },
   {
-    "id": 304,
-    "slug": "fintech-connect",
-    "name": "FinTech Connect",
-    "city": "London",
-    "country": "United Kingdom",
-    "lat": 51.5074,
-    "lng": -0.1278,
-    "start": "2026-12-01",
-    "end": "2026-12-02",
-    "tier": "major",
-    "topics": [
-      "fintech"
-    ],
-    "source": "fintechweekly",
-    "url": "https://www.fintechconnect.com/",
-    "v": 1
-  },
-  {
     "id": 305,
     "slug": "moneylive-summit-2027",
     "name": "MoneyLIVE Summit",
@@ -2923,24 +2887,6 @@
     ],
     "source": "manual",
     "url": "https://www.nexusluxembourg.com/",
-    "v": 1
-  },
-  {
-    "id": 444,
-    "slug": "blockchain-life-dubai-2026",
-    "name": "Blockchain Life 2026 Dubai",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "lat": 25.2048,
-    "lng": 55.2708,
-    "start": "2026-12-01",
-    "end": "2026-12-02",
-    "tier": "notable",
-    "topics": [
-      "crypto"
-    ],
-    "source": "fintechweekly",
-    "url": "https://blockchain-life.com/",
     "v": 1
   },
   {
