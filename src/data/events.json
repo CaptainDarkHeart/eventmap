@@ -421,8 +421,8 @@
     "country": "Singapore",
     "lat": 1.3521,
     "lng": 103.8198,
-    "start": "2027-04-29",
-    "end": "2027-04-30",
+    "start": "2027-05-26",
+    "end": "2027-05-28",
     "tier": "major",
     "topics": [
       "ai"
@@ -1410,7 +1410,7 @@
     "country": "New Zealand",
     "lat": -41.2865,
     "lng": 174.7762,
-    "start": "2027-05-07",
+    "start": "2027-05-06",
     "end": "2027-05-07",
     "tier": "notable",
     "topics": [
