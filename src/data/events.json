@@ -4183,24 +4183,5 @@
     "source": "manual",
     "url": "https://www.bengalurutechsummit.com/",
     "v": 1
-  },
-  {
-    "id": 517,
-    "slug": "ai-engineer-india-2027",
-    "name": "AI Engineer India",
-    "city": "Bengaluru",
-    "country": "India",
-    "lat": 12.9716,
-    "lng": 77.5946,
-    "start": "2027-02-17",
-    "end": "2027-02-19",
-    "tier": "notable",
-    "topics": [
-      "ai",
-      "dev-eng"
-    ],
-    "source": "manual",
-    "url": "https://ai.engineer/india/2027",
-    "v": 1
   }
 ]
