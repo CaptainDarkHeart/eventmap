@@ -4350,5 +4350,113 @@
     "source": "manual",
     "url": "https://gisec.ae/",
     "v": 1
+  },
+  {
+    "id": 526,
+    "slug": "coinfest-asia-2027",
+    "name": "Coinfest Asia",
+    "city": "Bali",
+    "country": "Indonesia",
+    "lat": -8.65,
+    "lng": 115.2167,
+    "start": "2027-08-19",
+    "end": "2027-08-20",
+    "tier": "notable",
+    "topics": [
+      "crypto"
+    ],
+    "source": "manual",
+    "url": "https://coinfest.asia/",
+    "v": 1
+  },
+  {
+    "id": 527,
+    "slug": "world-fintech-show-indonesia-2027",
+    "name": "World FinTech Show Indonesia",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "start": "2027-06-15",
+    "end": "2027-06-16",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://worldfintechshow.com/indonesia/",
+    "v": 1
+  },
+  {
+    "id": 528,
+    "slug": "bfsi-it-summit-indonesia-2027",
+    "name": "BFSI Innovation and Technology Summit Indonesia",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://bfsiitsummit.com/indonesia/",
+    "v": 1
+  },
+  {
+    "id": 529,
+    "slug": "world-ai-show-malaysia-2027",
+    "name": "World AI Show Malaysia",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "start": "2027-10-12",
+    "end": "2027-10-13",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://worldaishow.com/malaysia/",
+    "v": 1
+  },
+  {
+    "id": 530,
+    "slug": "digital-transformation-summit-malaysia-2027",
+    "name": "Digital Transformation Summit Malaysia",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "start": "2027-04-14",
+    "end": "2027-04-14",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://digitransformationsummit.com/malaysia/",
+    "v": 1
+  },
+  {
+    "id": 531,
+    "slug": "genai-summit-philippines-2027",
+    "name": "GenAI Summit Philippines",
+    "city": "Manila",
+    "country": "Philippines",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "start": "2027-04-28",
+    "end": "2027-04-29",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://collabconf.com/genai/philippines/",
+    "v": 1
   }
 ]
