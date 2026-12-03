@@ -5291,5 +5291,383 @@
     "source": "manual",
     "url": "https://aieverythingmea.com/",
     "v": 1
+  },
+  {
+    "id": 577,
+    "slug": "javaone-2027",
+    "name": "JavaOne",
+    "city": "Redwood City",
+    "country": "United States",
+    "lat": 37.4852,
+    "lng": -122.2364,
+    "start": "2027-03-23",
+    "end": "2027-03-25",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "http://javaone.com",
+    "v": 1
+  },
+  {
+    "id": 578,
+    "slug": "javaland-2027",
+    "name": "JavaLand",
+    "city": "Brühl",
+    "country": "Germany",
+    "lat": 50.8333,
+    "lng": 6.9,
+    "start": "2027-03-02",
+    "end": "2027-03-04",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.javaland.eu/en/home/",
+    "v": 1
+  },
+  {
+    "id": 579,
+    "slug": "basta-spring-2027",
+    "name": "BASTA! Spring",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "lat": 50.1109,
+    "lng": 8.6821,
+    "start": "2027-03-01",
+    "end": "2027-03-05",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://basta.net/frankfurt/",
+    "v": 1
+  },
+  {
+    "id": 580,
+    "slug": "fabcon-and-sqlcon-2027",
+    "name": "FABCON & SQLCON",
+    "city": "Atlanta",
+    "country": "United States",
+    "lat": 33.749,
+    "lng": -84.388,
+    "start": "2027-03-08",
+    "end": "2027-03-12",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://fabriccon.com",
+    "v": 1
+  },
+  {
+    "id": 581,
+    "slug": "spring-i-o-2027",
+    "name": "Spring I/O",
+    "city": "Valencia",
+    "country": "Spain",
+    "lat": 39.4699,
+    "lng": -0.3763,
+    "start": "2027-04-28",
+    "end": "2027-04-30",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://springio.net/",
+    "v": 1
+  },
+  {
+    "id": 582,
+    "slug": "codemotion-madrid-2027",
+    "name": "Codemotion Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "start": "2027-05-12",
+    "end": "2027-05-13",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://conferences.codemotion.com/madrid/",
+    "v": 1
+  },
+  {
+    "id": 583,
+    "slug": "jax-mainz-2027",
+    "name": "JAX Mainz",
+    "city": "Mainz",
+    "country": "Germany",
+    "lat": 50,
+    "lng": 8.2711,
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://jax.de/mainz/",
+    "v": 1
+  },
+  {
+    "id": 584,
+    "slug": "devoxx-greece-2027",
+    "name": "Devoxx Greece",
+    "city": "Athens",
+    "country": "Greece",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "start": "2027-04-15",
+    "end": "2027-04-17",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://devoxx.gr/",
+    "v": 1
+  },
+  {
+    "id": 585,
+    "slug": "grafanacon-2027",
+    "name": "GrafanaCON",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-04-27",
+    "end": "2027-04-29",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://grafana.com/events/grafanacon/",
+    "v": 1
+  },
+  {
+    "id": 586,
+    "slug": "percona-live-bay-area-2027",
+    "name": "Percona Live Bay Area",
+    "city": "Mountain View",
+    "country": "United States",
+    "lat": 37.3861,
+    "lng": -122.0839,
+    "start": "2027-05-11",
+    "end": "2027-05-13",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "http://perconalive.com/",
+    "v": 1
+  },
+  {
+    "id": 587,
+    "slug": "replay-2027",
+    "name": "Replay",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-05-17",
+    "end": "2027-05-19",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://replay.temporal.io",
+    "v": 1
+  },
+  {
+    "id": 588,
+    "slug": "srecon-americas-2027",
+    "name": "SREcon Americas",
+    "city": "Seattle",
+    "country": "United States",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "start": "2027-04-12",
+    "end": "2027-04-14",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.usenix.org/conference/srecon27americas",
+    "v": 1
+  },
+  {
+    "id": 589,
+    "slug": "postgres-conference-2027",
+    "name": "Postgres Conference",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": 37.3382,
+    "lng": -121.8863,
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://postgresconf.org/conferences/2027",
+    "v": 1
+  },
+  {
+    "id": 590,
+    "slug": "swetugg-stockholm-2027",
+    "name": "Swetugg Stockholm",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "start": "2027-02-02",
+    "end": "2027-02-03",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.swetugg.se/",
+    "v": 1
+  },
+  {
+    "id": 591,
+    "slug": "devsum-2027",
+    "name": "DevSum",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "start": "2027-05-27",
+    "end": "2027-05-28",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.devsum.se",
+    "v": 1
+  },
+  {
+    "id": 592,
+    "slug": "webexpo-2027",
+    "name": "WebExpo",
+    "city": "Prague",
+    "country": "Czechia",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "start": "2027-05-26",
+    "end": "2027-05-28",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://webexpo.net",
+    "v": 1
+  },
+  {
+    "id": 593,
+    "slug": "offensivecon-2027",
+    "name": "OffensiveCon",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.5174,
+    "lng": 13.3951,
+    "start": "2027-05-21",
+    "end": "2027-05-22",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://pretalx.com/offensivecon27/",
+    "v": 1
+  },
+  {
+    "id": 594,
+    "slug": "stareast-2027",
+    "name": "STAREAST",
+    "city": "Orlando",
+    "country": "United States",
+    "lat": 28.5384,
+    "lng": -81.3789,
+    "start": "2027-04-25",
+    "end": "2027-04-30",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://stareast.techwell.com/",
+    "v": 1
+  },
+  {
+    "id": 595,
+    "slug": "elixirconf-eu-2027",
+    "name": "ElixirConf EU",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "start": "2027-04-22",
+    "end": "2027-04-23",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.elixirconf.eu/",
+    "v": 1
+  },
+  {
+    "id": 596,
+    "slug": "cityjs-london-2027",
+    "name": "CityJS London",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://london.cityjsconf.org",
+    "v": 1
+  },
+  {
+    "id": 597,
+    "slug": "geecon-2027",
+    "name": "GeeCON",
+    "city": "Krakow",
+    "country": "Poland",
+    "lat": 50.0647,
+    "lng": 19.945,
+    "start": "2027-05-13",
+    "end": "2027-05-14",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://2027.geecon.org/",
+    "v": 1
   }
 ]
