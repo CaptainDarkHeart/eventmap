@@ -4623,5 +4623,42 @@
     "source": "manual",
     "url": "https://www.gitexcac.com/",
     "v": 1
+  },
+  {
+    "id": 541,
+    "slug": "startco-2027",
+    "name": "StartCo",
+    "city": "Medellín",
+    "country": "Colombia",
+    "lat": 6.2476,
+    "lng": -75.5658,
+    "start": "2027-04-22",
+    "end": "2027-04-23",
+    "tier": "major",
+    "topics": [
+      "startup-vc",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://www.startco.com.co/",
+    "v": 1
+  },
+  {
+    "id": 542,
+    "slug": "open-finance-connect-chile-2027",
+    "name": "Open Finance Connect Chile",
+    "city": "Santiago",
+    "country": "Chile",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "start": "2027-03-31",
+    "end": "2027-03-31",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.openfinanceconnect.cl/",
+    "v": 1
   }
 ]
