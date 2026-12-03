@@ -4716,5 +4716,101 @@
     "source": "manual",
     "url": "https://www.panacamara.com/eventos/expotech-2027/",
     "v": 1
+  },
+  {
+    "id": 546,
+    "slug": "rio-innovation-week-2027",
+    "name": "Rio Innovation Week",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "start": "2027-08-24",
+    "end": "2027-08-27",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.rioinnovationweek.com.br/",
+    "v": 1
+  },
+  {
+    "id": 547,
+    "slug": "sao-paulo-innovation-week-2027",
+    "name": "São Paulo Innovation Week",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "start": "2027-05-04",
+    "end": "2027-05-07",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://saopauloinnovationweek.com.br/",
+    "v": 1
+  },
+  {
+    "id": 548,
+    "slug": "campus-party-brasil-2027",
+    "name": "Campus Party Brasil",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "start": "2027-07-15",
+    "end": "2027-07-20",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://brasil.campus-party.org/",
+    "v": 1
+  },
+  {
+    "id": 549,
+    "slug": "aibc-americas-2027",
+    "name": "AIBC Americas",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "start": "2027-04-05",
+    "end": "2027-04-07",
+    "tier": "notable",
+    "topics": [
+      "crypto",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://aibc.world/events/aibc-americas-2027",
+    "v": 1
+  },
+  {
+    "id": 550,
+    "slug": "merge-buenos-aires-2027",
+    "name": "MERGE Buenos Aires",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "tier": "notable",
+    "topics": [
+      "crypto"
+    ],
+    "source": "manual",
+    "url": "https://www.mmerge.io/",
+    "v": 1
   }
 ]
