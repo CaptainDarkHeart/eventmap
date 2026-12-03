@@ -4125,5 +4125,82 @@
     "source": "manual",
     "url": "https://qubevents.com/africa-payments",
     "v": 1
+  },
+  {
+    "id": 514,
+    "slug": "singapore-fintech-festival-2027",
+    "name": "Singapore FinTech Festival",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-11-10",
+    "end": "2027-11-12",
+    "tier": "major",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.fintechfestival.sg/",
+    "v": 1
+  },
+  {
+    "id": 515,
+    "slug": "techsauce-global-summit-2027",
+    "name": "Techsauce Global Summit",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "start": "2027-08-25",
+    "end": "2027-08-27",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://summit.techsauce.co/",
+    "v": 1
+  },
+  {
+    "id": 516,
+    "slug": "bengaluru-tech-summit-2027",
+    "name": "Bengaluru Tech Summit",
+    "city": "Bengaluru",
+    "country": "India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "start": "2027-11-17",
+    "end": "2027-11-19",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.bengalurutechsummit.com/",
+    "v": 1
+  },
+  {
+    "id": 517,
+    "slug": "ai-engineer-india-2027",
+    "name": "AI Engineer India",
+    "city": "Bengaluru",
+    "country": "India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "start": "2027-02-17",
+    "end": "2027-02-19",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://ai.engineer/india/2027",
+    "v": 1
   }
 ]
