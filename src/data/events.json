@@ -4830,5 +4830,42 @@
     "source": "dealroom",
     "url": "https://www.token2049.com/new-york",
     "v": 1
+  },
+  {
+    "id": 552,
+    "slug": "chile-fintech-forum-2027",
+    "name": "Chile Fintech Forum",
+    "city": "Santiago",
+    "country": "Chile",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "start": "2027-05-19",
+    "end": "2027-05-20",
+    "tier": "major",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.chilefintechforum.com/",
+    "v": 1
+  },
+  {
+    "id": 553,
+    "slug": "america-digital-latam-2027",
+    "name": "América Digital Latam",
+    "city": "Santiago",
+    "country": "Chile",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "start": "2027-09-08",
+    "end": "2027-09-09",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://congreso.america-digital.com/",
+    "v": 1
   }
 ]
