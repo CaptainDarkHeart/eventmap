@@ -5253,5 +5253,43 @@
     "source": "manual",
     "url": "https://nasscom.in/ntlf",
     "v": 1
+  },
+  {
+    "id": 575,
+    "slug": "gitex-ai-turkiye-2027",
+    "name": "GITEX AI Türkiye",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "start": "2027-10-26",
+    "end": "2027-10-27",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.gitexturkiye.com/",
+    "v": 1
+  },
+  {
+    "id": 576,
+    "slug": "ai-everything-mea-egypt-2027",
+    "name": "AI Everything MEA Egypt",
+    "city": "Cairo",
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "start": "2027-06-01",
+    "end": "2027-06-02",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://aieverythingmea.com/",
+    "v": 1
   }
 ]
