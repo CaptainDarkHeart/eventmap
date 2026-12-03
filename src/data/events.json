@@ -4183,5 +4183,27 @@
     "source": "manual",
     "url": "https://www.bengalurutechsummit.com/",
     "v": 1
+  },
+  {
+    "id": 517,
+    "slug": "how-to-web-conference-2027",
+    "name": "How to Web Conference",
+    "city": "Bucharest",
+    "country": "Romania",
+    "lat": 44.4361,
+    "lng": 26.1027,
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "tier": "notable",
+    "topics": [
+      "startup-vc",
+      "ai",
+      "dev-eng",
+      "general-tech",
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.howtoweb.co",
+    "v": 1
   }
 ]
