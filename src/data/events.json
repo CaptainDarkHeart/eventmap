@@ -4089,5 +4089,41 @@
     "source": "manual",
     "url": "https://gitexnigeria.ng/",
     "v": 1
+  },
+  {
+    "id": 512,
+    "slug": "afritech-business-summit-2027",
+    "name": "Afritech Business Summit",
+    "city": "Abidjan",
+    "country": "Côte d’Ivoire",
+    "lat": 5.36,
+    "lng": -4.0083,
+    "start": "2027-03-22",
+    "end": "2027-03-25",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://afritechbusinesssummit.com/",
+    "v": 1
+  },
+  {
+    "id": 513,
+    "slug": "africa-payments-regtech-forum-2027",
+    "name": "Africa Payments & RegTech Forum",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "lat": -26.2041,
+    "lng": 28.0473,
+    "start": "2027-06-24",
+    "end": "2027-06-24",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://qubevents.com/africa-payments",
+    "v": 1
   }
 ]
