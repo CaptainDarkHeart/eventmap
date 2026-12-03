@@ -4960,5 +4960,279 @@
     "source": "manual",
     "url": "https://www.theafricaceoforum.com/en/",
     "v": 1
+  },
+  {
+    "id": 559,
+    "slug": "react-summit-2027",
+    "name": "React Summit",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-05-21",
+    "end": "2027-05-25",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://reactsummit.com",
+    "v": 1
+  },
+  {
+    "id": 560,
+    "slug": "jsnation-2027",
+    "name": "JSNation",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-05-21",
+    "end": "2027-05-25",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://jsnation.com",
+    "v": 1
+  },
+  {
+    "id": 561,
+    "slug": "gitex-ai-mediterranean-2027",
+    "name": "GITEX AI Mediterranean",
+    "city": "Rome",
+    "country": "Italy",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "start": "2027-04-21",
+    "end": "2027-04-22",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "confstech",
+    "url": "https://www.gitexitaly.com",
+    "v": 1
+  },
+  {
+    "id": 562,
+    "slug": "gitex-ai-serbia-2027",
+    "name": "GITEX AI Serbia",
+    "city": "Belgrade",
+    "country": "Serbia",
+    "lat": 44.7866,
+    "lng": 20.4489,
+    "start": "2027-05-25",
+    "end": "2027-05-27",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "confstech",
+    "url": "https://www.gitexserbia.com",
+    "v": 1
+  },
+  {
+    "id": 563,
+    "slug": "gophercon-europe-2027",
+    "name": "GopherCon Europe",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.5174,
+    "lng": 13.3951,
+    "start": "2027-06-14",
+    "end": "2027-06-17",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://www.gophercon.eu",
+    "v": 1
+  },
+  {
+    "id": 564,
+    "slug": "confoo-montreal-2027",
+    "name": "ConFoo Montreal",
+    "city": "Montreal",
+    "country": "Canada",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "start": "2027-02-24",
+    "end": "2027-02-26",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://confoo.ca/en/2027",
+    "v": 1
+  },
+  {
+    "id": 565,
+    "slug": "techex-north-america-2027",
+    "name": "TechEx North America",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": 37.3382,
+    "lng": -121.8863,
+    "start": "2027-06-16",
+    "end": "2027-06-17",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
+    "source": "confstech",
+    "url": "https://techexevent.com/northamerica",
+    "v": 1
+  },
+  {
+    "id": 566,
+    "slug": "dutch-ai-conference-2027",
+    "name": "Dutch AI Conference",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "confstech",
+    "url": "https://aiconference.nl",
+    "v": 1
+  },
+  {
+    "id": 567,
+    "slug": "webdevcon-2027",
+    "name": "Webdevcon",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-03-16",
+    "end": "2027-03-19",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://webdevcon.nl",
+    "v": 1
+  },
+  {
+    "id": 568,
+    "slug": "scale-2027",
+    "name": "SCaLE",
+    "city": "Pasadena",
+    "country": "United States",
+    "lat": 34.1478,
+    "lng": -118.1445,
+    "start": "2027-04-01",
+    "end": "2027-04-04",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://www.socallinuxexpo.org/scale/24x",
+    "v": 1
+  },
+  {
+    "id": 569,
+    "slug": "open-community-experience-2027",
+    "name": "Open Community Experience",
+    "city": "Brussels",
+    "country": "Belgium",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "start": "2027-04-13",
+    "end": "2027-04-15",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://ocxconf.org",
+    "v": 1
+  },
+  {
+    "id": 570,
+    "slug": "cityai-by-cityjs-2027",
+    "name": "CityAI by CityJS",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-04-21",
+    "end": "2027-04-23",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://london.cityaiconf.org",
+    "v": 1
+  },
+  {
+    "id": 571,
+    "slug": "genaix-2027",
+    "name": "GENAIX",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-04-15",
+    "end": "2027-04-16",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "confstech",
+    "url": "https://genaixworld.com",
+    "v": 1
+  },
+  {
+    "id": 572,
+    "slug": "enterprise-ai-summit-2027",
+    "name": "Enterprise AI Summit",
+    "city": "Portland",
+    "country": "United States",
+    "lat": 45.5152,
+    "lng": -122.6784,
+    "start": "2027-05-05",
+    "end": "2027-05-06",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "confstech",
+    "url": "https://events.itrevolution.com/2027-portland/",
+    "v": 1
+  },
+  {
+    "id": 573,
+    "slug": "ai-conf-asia-2027",
+    "name": "AI Conf Asia",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "lat": 27.7172,
+    "lng": 85.324,
+    "start": "2027-01-08",
+    "end": "2027-01-10",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "confstech",
+    "url": "https://aiconf.asia",
+    "v": 1
   }
 ]
