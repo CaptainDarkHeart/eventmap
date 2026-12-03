@@ -4458,5 +4458,150 @@
     "source": "manual",
     "url": "https://collabconf.com/genai/philippines/",
     "v": 1
+  },
+  {
+    "id": 532,
+    "slug": "auscert-2027",
+    "name": "AUSCERT Cyber Security Conference",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "lat": -28.0167,
+    "lng": 153.4,
+    "start": "2027-05-18",
+    "end": "2027-05-21",
+    "tier": "major",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://conference.auscert.org.au/",
+    "v": 1
+  },
+  {
+    "id": 533,
+    "slug": "anz-cyber-summit-2027",
+    "name": "ANZ Cyber Summit",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "start": "2027-09-28",
+    "end": "2027-09-29",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://anz.cyberseries.io/",
+    "v": 1
+  },
+  {
+    "id": 534,
+    "slug": "fin365-symphony-2027",
+    "name": "Fin365 Symphony",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "start": "2027-02-17",
+    "end": "2027-02-18",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://symphony2027.fin365.com.au/",
+    "v": 1
+  },
+  {
+    "id": 535,
+    "slug": "bfsi-it-summit-australia-2027",
+    "name": "BFSI Innovation & Technology Summit Australia",
+    "city": "Sydney",
+    "country": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "start": "2027-08-17",
+    "end": "2027-08-17",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://bfsiitsummit.com/australia/",
+    "v": 1
+  },
+  {
+    "id": 536,
+    "slug": "multicore-world-2027",
+    "name": "Multicore World",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "lat": -43.5321,
+    "lng": 172.6362,
+    "start": "2027-02-21",
+    "end": "2027-02-25",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://multicore.world/",
+    "v": 1
+  },
+  {
+    "id": 537,
+    "slug": "tech-summit-christchurch-2027",
+    "name": "Tech Summit Christchurch",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "lat": -43.5321,
+    "lng": 172.6362,
+    "start": "2027-09-16",
+    "end": "2027-09-16",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://techsummit.nz/",
+    "v": 1
+  },
+  {
+    "id": 538,
+    "slug": "nzx-tech-investor-day-2027",
+    "name": "NZX Tech Investor Day",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "lat": -36.8485,
+    "lng": 174.7633,
+    "start": "2027-03-11",
+    "end": "2027-03-11",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.eventbrite.co.nz/e/nzx-tech-investor-day-2027-tickets-1999447643726",
+    "v": 1
+  },
+  {
+    "id": 539,
+    "slug": "govtech-aotearoa-2027",
+    "name": "GovTech Aotearoa",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "lat": -41.2866,
+    "lng": 174.7756,
+    "start": "2027-05-25",
+    "end": "2027-05-25",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://govtech.aventedge.com/",
+    "v": 1
   }
 ]
