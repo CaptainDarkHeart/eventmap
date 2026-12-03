@@ -4812,5 +4812,23 @@
     "source": "manual",
     "url": "https://www.mmerge.io/",
     "v": 1
+  },
+  {
+    "id": 551,
+    "slug": "token2049-new-york-2027",
+    "name": "TOKEN2049 New York",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-06-16",
+    "end": "2027-06-17",
+    "tier": "major",
+    "topics": [
+      "crypto"
+    ],
+    "source": "dealroom",
+    "url": "https://www.token2049.com/new-york",
+    "v": 1
   }
 ]
