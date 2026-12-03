@@ -4867,5 +4867,98 @@
     "source": "manual",
     "url": "https://congreso.america-digital.com/",
     "v": 1
+  },
+  {
+    "id": 554,
+    "slug": "craft-conference-2027",
+    "name": "Craft Conference",
+    "city": "Budapest",
+    "country": "Hungary",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "start": "2027-06-03",
+    "end": "2027-06-04",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://craft-conf.com/2027/",
+    "v": 1
+  },
+  {
+    "id": 555,
+    "slug": "it-arena-2027",
+    "name": "IT ARENA",
+    "city": "Lviv",
+    "country": "Ukraine",
+    "lat": 49.8397,
+    "lng": 24.0297,
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://itarena.ua/",
+    "v": 1
+  },
+  {
+    "id": 556,
+    "slug": "ai-growth-summit-usa-2027",
+    "name": "AI Growth Summit USA",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-08-23",
+    "end": "2027-08-25",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://founderpath.com/ai-growth-summit/usa/2027",
+    "v": 1
+  },
+  {
+    "id": 557,
+    "slug": "update-conference-krakow-2027",
+    "name": "Update Conference Krakow",
+    "city": "Krakow",
+    "country": "Poland",
+    "lat": 50.0647,
+    "lng": 19.945,
+    "start": "2027-06-02",
+    "end": "2027-06-03",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://updateconference.net/",
+    "v": 1
+  },
+  {
+    "id": 558,
+    "slug": "africa-ceo-forum-2027",
+    "name": "Africa CEO Forum",
+    "city": "Abidjan",
+    "country": "Côte d’Ivoire",
+    "lat": 5.36,
+    "lng": -4.0083,
+    "start": "2027-05-03",
+    "end": "2027-05-04",
+    "tier": "notable",
+    "topics": [
+      "startup-vc",
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.theafricaceoforum.com/en/",
+    "v": 1
   }
 ]
