@@ -1233,26 +1233,6 @@
     "v": 1
   },
   {
-    "id": 191,
-    "slug": "art-of-technology-lagos-2026",
-    "name": "Art of Technology Lagos (AOT Lagos)",
-    "city": "Lagos",
-    "country": "Nigeria",
-    "lat": 6.4253,
-    "lng": 3.4441,
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "tier": "major",
-    "topics": [
-      "general-tech",
-      "ai",
-      "startup-vc"
-    ],
-    "source": "manual",
-    "url": "https://aotlagos.com/",
-    "v": 1
-  },
-  {
     "id": 198,
     "slug": "semicon-china-2027",
     "name": "SEMICON China",
@@ -1722,24 +1702,6 @@
     "v": 1
   },
   {
-    "id": 334,
-    "slug": "nvidia-gtc-washington-dc-2026",
-    "name": "NVIDIA GTC Washington, D.C.",
-    "city": "Washington, D.C.",
-    "country": "United States",
-    "lat": 38.9072,
-    "lng": -77.0369,
-    "start": "2026-11-30",
-    "end": "2026-12-03",
-    "tier": "major",
-    "topics": [
-      "ai"
-    ],
-    "source": "manual",
-    "url": "https://www.nvidia.com/gtc/dc/",
-    "v": 1
-  },
-  {
     "id": 335,
     "slug": "aaai-27",
     "name": "AAAI-27",
@@ -1793,24 +1755,6 @@
     ],
     "source": "manual",
     "url": "https://www.developerweek.com/",
-    "v": 1
-  },
-  {
-    "id": 353,
-    "slug": "odsc-ai-nyc-2026",
-    "name": "ODSC AI NYC",
-    "city": "New York",
-    "country": "United States",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "start": "2026-12-02",
-    "end": "2026-12-03",
-    "tier": "notable",
-    "topics": [
-      "ai"
-    ],
-    "source": "lfai",
-    "url": "https://summit.ai/",
     "v": 1
   },
   {
@@ -2726,24 +2670,6 @@
     "v": 1
   },
   {
-    "id": 423,
-    "slug": "black-hat-mea-2026",
-    "name": "Black Hat MEA",
-    "city": "Riyadh",
-    "country": "Saudi Arabia",
-    "lat": 24.7136,
-    "lng": 46.6753,
-    "start": "2026-12-01",
-    "end": "2026-12-03",
-    "tier": "notable",
-    "topics": [
-      "security"
-    ],
-    "source": "manual",
-    "url": "https://blackhatmea.com",
-    "v": 1
-  },
-  {
     "id": 428,
     "slug": "superai-london-2027",
     "name": "SuperAI London",
@@ -3337,43 +3263,6 @@
     ],
     "source": "dealroom",
     "url": "https://adoptai.artefact.com/",
-    "v": 1
-  },
-  {
-    "id": 471,
-    "slug": "celosphere-2026",
-    "name": "Celosphere",
-    "city": "Munich",
-    "country": "Germany",
-    "lat": 48.1351,
-    "lng": 11.582,
-    "start": "2026-12-01",
-    "end": "2026-12-03",
-    "tier": "notable",
-    "topics": [
-      "general-tech",
-      "ai"
-    ],
-    "source": "techmeme",
-    "url": "https://www.celonis.com/celosphere/",
-    "v": 1
-  },
-  {
-    "id": 472,
-    "slug": "insurtech-insights-asia-2026",
-    "name": "Insurtech Insights Asia",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "lat": 22.3193,
-    "lng": 114.1694,
-    "start": "2026-12-02",
-    "end": "2026-12-03",
-    "tier": "notable",
-    "topics": [
-      "fintech"
-    ],
-    "source": "fintechweekly",
-    "url": "https://www.insurtechinsights.com/asia/",
     "v": 1
   },
   {
