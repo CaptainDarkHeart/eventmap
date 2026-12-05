@@ -5576,5 +5576,23 @@
     "source": "manual",
     "url": "https://slush.org/",
     "v": 1
+  },
+  {
+    "id": 599,
+    "slug": "cybersec-europe-2027",
+    "name": "Cybersec Europe",
+    "city": "Brussels",
+    "country": "Belgium",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "start": "2027-05-26",
+    "end": "2027-05-27",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.cyberseceurope.com/",
+    "v": 1
   }
 ]
