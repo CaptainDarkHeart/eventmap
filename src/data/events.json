@@ -36,24 +36,6 @@
     "v": 1
   },
   {
-    "id": 43,
-    "slug": "aws-re-invent",
-    "name": "AWS re:Invent",
-    "city": "Las Vegas",
-    "country": "United States",
-    "lat": 36.1699,
-    "lng": -115.1398,
-    "start": "2026-11-30",
-    "end": "2026-12-04",
-    "tier": "mega",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "dealroom",
-    "url": "https://reinvent.awsevents.com/",
-    "v": 1
-  },
-  {
     "id": 45,
     "slug": "abu-dhabi-finance-week",
     "name": "Abu Dhabi Finance Week",
@@ -1029,24 +1011,6 @@
     "v": 1
   },
   {
-    "id": 173,
-    "slug": "yow-melbourne-2026",
-    "name": "YOW! Melbourne",
-    "city": "Melbourne",
-    "country": "Australia",
-    "lat": -37.8136,
-    "lng": 144.9631,
-    "start": "2026-12-02",
-    "end": "2026-12-04",
-    "tier": "notable",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "devevents",
-    "url": "https://yowcon.com/melbourne-2026",
-    "v": 1
-  },
-  {
     "id": 174,
     "slug": "ddd-brisbane-2026",
     "name": "DDD Brisbane",
@@ -1398,24 +1362,6 @@
     ],
     "source": "manual",
     "url": "https://nztechrally.nz/",
-    "v": 1
-  },
-  {
-    "id": 230,
-    "slug": "teamlead-conf-2026",
-    "name": "TeamLead Conf",
-    "city": "Moscow",
-    "country": "Russia",
-    "lat": 55.7558,
-    "lng": 37.6173,
-    "start": "2026-12-03",
-    "end": "2026-12-04",
-    "tier": "notable",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "manual",
-    "url": "https://teamleadconf.ru/",
     "v": 1
   },
   {
@@ -3248,24 +3194,6 @@
     "v": 1
   },
   {
-    "id": 470,
-    "slug": "adopt-ai-grand-palais-2026",
-    "name": "Adopt AI Grand Palais",
-    "city": "Paris",
-    "country": "France",
-    "lat": 48.8566,
-    "lng": 2.3522,
-    "start": "2026-12-03",
-    "end": "2026-12-04",
-    "tier": "major",
-    "topics": [
-      "ai"
-    ],
-    "source": "dealroom",
-    "url": "https://adoptai.artefact.com/",
-    "v": 1
-  },
-  {
     "id": 473,
     "slug": "integrated-systems-europe-2027",
     "name": "Integrated Systems Europe (ISE)",
@@ -3827,24 +3755,6 @@
     ],
     "source": "techmeme",
     "url": "https://q2b.qcware.com/",
-    "v": 1
-  },
-  {
-    "id": 504,
-    "slug": "proof-of-talk-abu-dhabi-2026",
-    "name": "Proof of Talk Abu Dhabi",
-    "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
-    "lat": 24.4539,
-    "lng": 54.3773,
-    "start": "2026-12-03",
-    "end": "2026-12-04",
-    "tier": "notable",
-    "topics": [
-      "crypto"
-    ],
-    "source": "dealroom",
-    "url": "https://proofoftalk.io/",
     "v": 1
   },
   {
