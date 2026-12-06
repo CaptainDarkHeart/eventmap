@@ -5504,5 +5504,23 @@
     "source": "manual",
     "url": "https://www.cyberseceurope.com/",
     "v": 1
+  },
+  {
+    "id": 600,
+    "slug": "rise-of-ai-2027",
+    "name": "Rise of AI Conference",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "start": "2027-05-12",
+    "end": "2027-05-12",
+    "tier": "notable",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://riseof.ai/",
+    "v": 1
   }
 ]
