@@ -1011,24 +1011,6 @@
     "v": 1
   },
   {
-    "id": 174,
-    "slug": "ddd-brisbane-2026",
-    "name": "DDD Brisbane",
-    "city": "Brisbane",
-    "country": "Australia",
-    "lat": -27.4698,
-    "lng": 153.0251,
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "tier": "notable",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "devevents",
-    "url": "https://dddbrisbane.com/",
-    "v": 1
-  },
-  {
     "id": 175,
     "slug": "yow-brisbane-2026",
     "name": "YOW! Brisbane",
