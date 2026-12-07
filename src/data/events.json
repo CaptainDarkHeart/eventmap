@@ -5504,5 +5504,96 @@
     "source": "manual",
     "url": "https://riseof.ai/",
     "v": 1
+  },
+  {
+    "id": 601,
+    "slug": "ifa-berlin-2027",
+    "name": "IFA Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "start": "2027-09-03",
+    "end": "2027-09-07",
+    "tier": "mega",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.ifa-berlin.com/",
+    "v": 1
+  },
+  {
+    "id": 602,
+    "slug": "republica-27",
+    "name": "re:publica",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "start": "2027-05-10",
+    "end": "2027-05-12",
+    "tier": "major",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://re-publica.com/en",
+    "v": 1
+  },
+  {
+    "id": 603,
+    "slug": "gamescom-2027",
+    "name": "gamescom",
+    "city": "Cologne",
+    "country": "Germany",
+    "lat": 50.9375,
+    "lng": 6.9603,
+    "start": "2027-08-23",
+    "end": "2027-08-29",
+    "tier": "mega",
+    "topics": [
+      "gaming"
+    ],
+    "source": "manual",
+    "url": "https://www.gamescom.global/en",
+    "v": 1
+  },
+  {
+    "id": 604,
+    "slug": "point-zero-forum-2027",
+    "name": "Point Zero Forum",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "lat": 47.3769,
+    "lng": 8.5417,
+    "start": "2027-06-28",
+    "end": "2027-06-30",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.pointzeroforum.com/",
+    "v": 1
+  },
+  {
+    "id": 605,
+    "slug": "isc-high-performance-2027",
+    "name": "ISC High Performance",
+    "city": "Hamburg",
+    "country": "Germany",
+    "lat": 53.5511,
+    "lng": 9.9937,
+    "start": "2027-06-07",
+    "end": "2027-06-11",
+    "tier": "major",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "manual",
+    "url": "https://www.isc-hpc.com/",
+    "v": 1
   }
 ]
