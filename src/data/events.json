@@ -5595,5 +5595,77 @@
     "source": "manual",
     "url": "https://www.isc-hpc.com/",
     "v": 1
+  },
+  {
+    "id": 606,
+    "slug": "wolves-summit-warsaw-2027",
+    "name": "Wolves Summit",
+    "city": "Warsaw",
+    "country": "Poland",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "start": "2027-04-07",
+    "end": "2027-04-08",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.wolvessummit.com/",
+    "v": 1
+  },
+  {
+    "id": 607,
+    "slug": "fintech-revolution-2027",
+    "name": "FinTech R:Evolution",
+    "city": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "start": "2027-03-31",
+    "end": "2027-03-31",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "fintechweekly",
+    "url": "https://francefintech.org/fft27/",
+    "v": 1
+  },
+  {
+    "id": 608,
+    "slug": "stockholm-fintech-week-2027",
+    "name": "Stockholm Fintech Week",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "start": "2027-03-17",
+    "end": "2027-03-18",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "fintechweekly",
+    "url": "https://stockholmfintechweek.com/",
+    "v": 1
+  },
+  {
+    "id": 609,
+    "slug": "frankfurt-digital-finance-2027",
+    "name": "Frankfurt Digital Finance",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "lat": 50.1109,
+    "lng": 8.6821,
+    "start": "2027-02-10",
+    "end": "2027-02-11",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "fintechweekly",
+    "url": "https://frankfurt-digital-finance.de/",
+    "v": 1
   }
 ]
