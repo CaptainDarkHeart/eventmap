@@ -2561,24 +2561,6 @@
     "v": 1
   },
   {
-    "id": 416,
-    "slug": "fortune-brainstorm-ai-2026",
-    "name": "Fortune Brainstorm AI",
-    "city": "San Francisco",
-    "country": "United States",
-    "lat": 37.7749,
-    "lng": -122.4194,
-    "start": "2026-12-07",
-    "end": "2026-12-08",
-    "tier": "notable",
-    "topics": [
-      "ai"
-    ],
-    "source": "techmeme",
-    "url": "https://conferences.fortune.com/event/brainstorm-ai-2026/",
-    "v": 1
-  },
-  {
     "id": 421,
     "slug": "qcon-ai-new-york-2026",
     "name": "QCon AI New York",
