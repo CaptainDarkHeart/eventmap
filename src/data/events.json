@@ -5667,5 +5667,24 @@
     "source": "fintechweekly",
     "url": "https://frankfurt-digital-finance.de/",
     "v": 1
+  },
+  {
+    "id": 610,
+    "slug": "microsoft-build-2027",
+    "name": "Microsoft Build",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-06-09",
+    "end": "2027-06-10",
+    "tier": "major",
+    "topics": [
+      "dev-eng",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://build.microsoft.com/",
+    "v": 1
   }
 ]
