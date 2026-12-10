@@ -5668,5 +5668,23 @@
     "source": "manual",
     "url": "https://build.microsoft.com/",
     "v": 1
+  },
+  {
+    "id": 611,
+    "slug": "eu-startups-summit-2027",
+    "name": "EU-Startups Summit",
+    "city": "Valletta",
+    "country": "Malta",
+    "lat": 35.8989,
+    "lng": 14.5146,
+    "start": "2027-05-13",
+    "end": "2027-05-14",
+    "tier": "major",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.eventbrite.co.uk/e/eu-startups-summit-tickets-1989206057867",
+    "v": 1
   }
 ]
