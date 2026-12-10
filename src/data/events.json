@@ -1011,24 +1011,6 @@
     "v": 1
   },
   {
-    "id": 175,
-    "slug": "yow-brisbane-2026",
-    "name": "YOW! Brisbane",
-    "city": "Brisbane",
-    "country": "Australia",
-    "lat": -27.4698,
-    "lng": 153.0251,
-    "start": "2026-12-07",
-    "end": "2026-12-09",
-    "tier": "notable",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "devevents",
-    "url": "https://yowcon.com/brisbane-2026",
-    "v": 1
-  },
-  {
     "id": 176,
     "slug": "everything-open-2027",
     "name": "Everything Open",
@@ -1235,24 +1217,6 @@
     ],
     "source": "techmeme",
     "url": "https://www.mwcshanghai.com/",
-    "v": 1
-  },
-  {
-    "id": 205,
-    "slug": "open-source-summit-japan-2026",
-    "name": "Open Source Summit Japan",
-    "city": "Tokyo",
-    "country": "Japan",
-    "lat": 35.6762,
-    "lng": 139.6503,
-    "start": "2026-12-07",
-    "end": "2026-12-09",
-    "tier": "major",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "japanconf",
-    "url": "https://events.linuxfoundation.org/open-source-summit-japan/",
     "v": 1
   },
   {
@@ -2672,24 +2636,6 @@
     "v": 1
   },
   {
-    "id": 441,
-    "slug": "us-banktech-summit-2026",
-    "name": "U.S. BankTech Summit",
-    "city": "Oak Brook",
-    "country": "United States",
-    "lat": 41.8398,
-    "lng": -87.9528,
-    "start": "2026-12-07",
-    "end": "2026-12-09",
-    "tier": "notable",
-    "topics": [
-      "fintech"
-    ],
-    "source": "manual",
-    "url": "https://www.usbanktechsummit.com/",
-    "v": 1
-  },
-  {
     "id": 442,
     "slug": "global-blockchain-show-abu-dhabi-2026",
     "name": "Global Blockchain Show Abu Dhabi",
@@ -2723,24 +2669,6 @@
     ],
     "source": "manual",
     "url": "https://www.nexusluxembourg.com/",
-    "v": 1
-  },
-  {
-    "id": 445,
-    "slug": "ftt-fintech-festival-north-america-2026",
-    "name": "FTT Fintech Festival North America",
-    "city": "Austin",
-    "country": "United States",
-    "lat": 30.2672,
-    "lng": -97.7431,
-    "start": "2026-12-08",
-    "end": "2026-12-09",
-    "tier": "notable",
-    "topics": [
-      "fintech"
-    ],
-    "source": "fintechweekly",
-    "url": "https://www.fintechtalents.com/events/north-america/ftt-fintech-festival/",
     "v": 1
   },
   {
@@ -2780,24 +2708,6 @@
     ],
     "source": "manual",
     "url": "https://interrupt.langchain.com/",
-    "v": 1
-  },
-  {
-    "id": 449,
-    "slug": "unitedxr-europe-2026",
-    "name": "UnitedXR Europe 2026",
-    "city": "Brussels",
-    "country": "Belgium",
-    "lat": 50.8503,
-    "lng": 4.3517,
-    "start": "2026-12-07",
-    "end": "2026-12-09",
-    "tier": "notable",
-    "topics": [
-      "general-tech"
-    ],
-    "source": "manual",
-    "url": "https://events.unitedxr.eu/2026",
     "v": 1
   },
   {
