@@ -5686,5 +5686,25 @@
     "source": "manual",
     "url": "https://www.eventbrite.co.uk/e/eu-startups-summit-tickets-1989206057867",
     "v": 1
+  },
+  {
+    "id": 612,
+    "slug": "ethconf-2027",
+    "name": "ETHConf",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-06-14",
+    "end": "2027-06-15",
+    "tier": "major",
+    "topics": [
+      "crypto",
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://ethconf.com/",
+    "organizer": "ETHGlobal",
+    "v": 1
   }
 ]
