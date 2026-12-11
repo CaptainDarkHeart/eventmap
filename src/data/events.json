@@ -5616,5 +5616,24 @@
     "url": "https://ethconf.com/",
     "organizer": "ETHGlobal",
     "v": 1
+  },
+  {
+    "id": 613,
+    "slug": "payments-canada-summit-2027",
+    "name": "Payments Canada SUMMIT",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "start": "2027-05-04",
+    "end": "2027-05-06",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.payments.ca/summit",
+    "organizer": "Payments Canada",
+    "v": 1
   }
 ]
