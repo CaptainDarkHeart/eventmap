@@ -36,24 +36,6 @@
     "v": 1
   },
   {
-    "id": 45,
-    "slug": "abu-dhabi-finance-week",
-    "name": "Abu Dhabi Finance Week",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "lat": 24.4539,
-    "lng": 54.3773,
-    "start": "2026-12-07",
-    "end": "2026-12-10",
-    "tier": "major",
-    "topics": [
-      "fintech"
-    ],
-    "source": "dealroom",
-    "url": "",
-    "v": 1
-  },
-  {
     "id": 46,
     "slug": "gitex-global-expand-north-star",
     "name": "GITEX Global (Expand North Star)",
@@ -1647,24 +1629,6 @@
     ],
     "source": "manual",
     "url": "https://www.developerweek.com/",
-    "v": 1
-  },
-  {
-    "id": 354,
-    "slug": "the-ai-summit-new-york-2026",
-    "name": "The AI Summit New York",
-    "city": "New York",
-    "country": "United States",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "start": "2026-12-09",
-    "end": "2026-12-10",
-    "tier": "major",
-    "topics": [
-      "ai"
-    ],
-    "source": "lfai",
-    "url": "https://newyork.theaisummit.com/",
     "v": 1
   },
   {
@@ -3611,24 +3575,6 @@
     ],
     "source": "techmeme",
     "url": "https://spring.shoptalk.com/",
-    "v": 1
-  },
-  {
-    "id": 503,
-    "slug": "q2b-chicago-2026",
-    "name": "Q2B Chicago",
-    "city": "Chicago",
-    "country": "United States",
-    "lat": 41.8781,
-    "lng": -87.6298,
-    "start": "2026-12-08",
-    "end": "2026-12-10",
-    "tier": "notable",
-    "topics": [
-      "general-tech"
-    ],
-    "source": "techmeme",
-    "url": "https://q2b.qcware.com/",
     "v": 1
   },
   {
