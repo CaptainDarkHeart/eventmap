@@ -5581,5 +5581,24 @@
     "url": "https://www.payments.ca/summit",
     "organizer": "Payments Canada",
     "v": 1
+  },
+  {
+    "id": 614,
+    "slug": "valencia-digital-summit",
+    "name": "Valencia Digital Summit",
+    "city": "Valencia",
+    "country": "Spain",
+    "lat": 39.4699,
+    "lng": -0.3763,
+    "start": "2027-10-20",
+    "end": "2027-10-21",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://startupvalencia.org/vds/",
+    "v": 1
   }
 ]
