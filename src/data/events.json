@@ -36,42 +36,6 @@
     "v": 1
   },
   {
-    "id": 46,
-    "slug": "gitex-global-expand-north-star",
-    "name": "GITEX Global (Expand North Star)",
-    "city": "Dubai",
-    "country": "UAE",
-    "lat": 25.2048,
-    "lng": 55.2708,
-    "start": "2026-12-07",
-    "end": "2026-12-11",
-    "tier": "mega",
-    "topics": [
-      "general-tech"
-    ],
-    "source": "dealroom",
-    "url": "https://expandnorthstar.com/",
-    "v": 1
-  },
-  {
-    "id": 47,
-    "slug": "comeup",
-    "name": "COMEUP",
-    "city": "Seoul",
-    "country": "South Korea",
-    "lat": 37.5665,
-    "lng": 126.978,
-    "start": "2026-12-09",
-    "end": "2026-12-11",
-    "tier": "major",
-    "topics": [
-      "startup-vc"
-    ],
-    "source": "dealroom",
-    "url": "https://www.comeup.org/",
-    "v": 1
-  },
-  {
     "id": 48,
     "slug": "ces",
     "name": "CES",
@@ -2309,24 +2273,6 @@
     "v": 1
   },
   {
-    "id": 403,
-    "slug": "droidcon-london-2026",
-    "name": "droidcon London",
-    "city": "London",
-    "country": "United Kingdom",
-    "lat": 51.5074,
-    "lng": -0.1278,
-    "start": "2026-12-10",
-    "end": "2026-12-11",
-    "tier": "notable",
-    "topics": [
-      "dev-eng"
-    ],
-    "source": "techmeme",
-    "url": "https://london.droidcon.com/",
-    "v": 1
-  },
-  {
     "id": 404,
     "slug": "consensus-hong-kong-2027",
     "name": "Consensus Hong Kong",
@@ -2597,24 +2543,6 @@
     ],
     "source": "manual",
     "url": "https://asia.money2020.com/",
-    "v": 1
-  },
-  {
-    "id": 442,
-    "slug": "global-blockchain-show-abu-dhabi-2026",
-    "name": "Global Blockchain Show Abu Dhabi",
-    "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
-    "lat": 24.4539,
-    "lng": 54.3773,
-    "start": "2026-12-10",
-    "end": "2026-12-11",
-    "tier": "notable",
-    "topics": [
-      "crypto"
-    ],
-    "source": "manual",
-    "url": "https://globalblockchainshow.com/",
     "v": 1
   },
   {
@@ -5612,7 +5540,9 @@
     "start": "2027-06-02",
     "end": "2027-06-04",
     "tier": "major",
-    "topics": ["startup-vc"],
+    "topics": [
+      "startup-vc"
+    ],
     "source": "manual",
     "url": "https://www.southsummit.io/e/madrid/en",
     "v": 1
@@ -5628,7 +5558,9 @@
     "start": "2027-06-01",
     "end": "2027-06-03",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://europe.shoptalk.com/",
     "v": 1
@@ -5644,7 +5576,9 @@
     "start": "2027-04-20",
     "end": "2027-04-20",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.innovatefinance.com/ifgs2027/",
     "organizer": "Innovate Finance",
@@ -5661,7 +5595,9 @@
     "start": "2027-11-08",
     "end": "2027-11-11",
     "tier": "major",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/",
     "v": 1
@@ -5677,7 +5613,9 @@
     "start": "2027-08-25",
     "end": "2027-08-26",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/",
     "v": 1
@@ -5693,7 +5631,10 @@
     "start": "2027-04-08",
     "end": "2027-04-09",
     "tier": "notable",
-    "topics": ["ai", "dev-eng"],
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
     "source": "lfai",
     "url": "https://events.linuxfoundation.org/pytorch-conference-europe/",
     "v": 1
@@ -5709,7 +5650,9 @@
     "start": "2027-09-20",
     "end": "2027-09-22",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/open-source-summit-europe-2027/",
     "v": 1
@@ -5725,7 +5668,9 @@
     "start": "2027-05-17",
     "end": "2027-05-19",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/open-source-summit-north-america/",
     "v": 1
@@ -5741,7 +5686,9 @@
     "start": "2027-04-07",
     "end": "2027-04-08",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/opensearchcon-europe/",
     "v": 1
@@ -5757,7 +5704,9 @@
     "start": "2027-12-06",
     "end": "2027-12-08",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://events.linuxfoundation.org/open-source-summit-japan-2027/",
     "v": 1
@@ -5773,7 +5722,10 @@
     "start": "2027-04-19",
     "end": "2027-04-20",
     "tier": "notable",
-    "topics": ["security", "ai"],
+    "topics": [
+      "security",
+      "ai"
+    ],
     "source": "lfai",
     "url": "https://events.linuxfoundation.org/confidential-computing-summit/",
     "v": 1
@@ -5789,7 +5741,9 @@
     "start": "2027-04-11",
     "end": "2027-04-14",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.nacha.org/events/smarter-faster-payments-2027",
     "organizer": "Nacha",
@@ -5806,7 +5760,9 @@
     "start": "2027-04-07",
     "end": "2027-04-08",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.fibe-berlin.com/",
     "v": 1
@@ -5822,7 +5778,10 @@
     "start": "2027-12-06",
     "end": "2027-12-08",
     "tier": "mega",
-    "topics": ["startup-vc", "general-tech"],
+    "topics": [
+      "startup-vc",
+      "general-tech"
+    ],
     "source": "techcrunch",
     "url": "https://techcrunch.com/events/techcrunch-disrupt/",
     "organizer": "TechCrunch",
@@ -5839,7 +5798,10 @@
     "start": "2027-09-22",
     "end": "2027-09-23",
     "tier": "major",
-    "topics": ["ai", "general-tech"],
+    "topics": [
+      "ai",
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://www.bigdataldn.com/",
     "v": 1
@@ -5855,7 +5817,9 @@
     "start": "2027-09-20",
     "end": "2027-09-23",
     "tier": "mega",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "manual",
     "url": "https://www.sibos.com/about/future-sibos",
     "organizer": "Swift",
@@ -5872,7 +5836,10 @@
     "start": "2027-09-21",
     "end": "2027-09-23",
     "tier": "mega",
-    "topics": ["general-tech", "ai"],
+    "topics": [
+      "general-tech",
+      "ai"
+    ],
     "source": "manual",
     "url": "https://www.salesforce.com/dreamforce/",
     "organizer": "Salesforce",
@@ -5889,7 +5856,9 @@
     "start": "2027-09-14",
     "end": "2027-09-16",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://money2020middleeast.com/",
     "v": 1
@@ -5905,7 +5874,9 @@
     "start": "2027-03-15",
     "end": "2027-03-17",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "confstech",
     "url": "https://conference.ctocraft.com/london",
     "v": 1
@@ -5921,7 +5892,9 @@
     "start": "2027-06-09",
     "end": "2027-06-10",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "confstech",
     "url": "https://enterjs.de/",
     "v": 1
@@ -5937,7 +5910,9 @@
     "start": "2027-04-21",
     "end": "2027-04-22",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.pay360event.com/",
     "v": 1
@@ -5953,7 +5928,9 @@
     "start": "2027-06-15",
     "end": "2027-06-16",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.ebaday.com/",
     "v": 1
@@ -5969,7 +5946,9 @@
     "start": "2027-06-16",
     "end": "2027-06-17",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://europe.insuretechconnect.com/",
     "v": 1
@@ -5985,7 +5964,9 @@
     "start": "2027-09-20",
     "end": "2027-09-24",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://www.fintechweek.london/",
     "v": 1
@@ -6001,7 +5982,9 @@
     "start": "2027-04-19",
     "end": "2027-04-21",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "fintechweekly",
     "url": "https://transactshow.com/",
     "v": 1
