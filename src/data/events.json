@@ -1,23 +1,5 @@
 [
   {
-    "id": 162,
-    "slug": "neurips-2026",
-    "name": "NeurIPS",
-    "city": "Sydney",
-    "country": "Australia",
-    "lat": -33.8688,
-    "lng": 151.2093,
-    "start": "2026-12-06",
-    "end": "2026-12-12",
-    "tier": "mega",
-    "topics": [
-      "ai"
-    ],
-    "source": "techmeme",
-    "url": "https://neurips.cc/",
-    "v": 1
-  },
-  {
     "id": 148,
     "slug": "finovate-europe",
     "name": "Finovate Europe",
