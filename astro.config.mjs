@@ -25,9 +25,19 @@ function sitemapAlias() {
 	};
 }
 
+// Event pages keep the lastmod already published on the live site; only new ones get today's date.
+// A lastmod that changes on every daily build teaches Google to ignore it. If the fetch fails,
+// every URL falls back to today.
+const buildTime = new Date().toISOString();
+const published = new Map();
+try {
+	const res = await fetch('https://techeventsmap.com/sitemap-0.xml', { signal: AbortSignal.timeout(10000) });
+	for (const [, loc, mod] of (await res.text()).matchAll(/<loc>([^<]+\/events\/[^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) published.set(loc, mod);
+} catch {}
+
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://techeventsmap.com',
-	integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/contact/'), lastmod: new Date() }), sitemapAlias()],
+	integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/contact/'), serialize: (item) => ({ ...item, lastmod: published.get(item.url) ?? buildTime }) }), sitemapAlias()],
 	devToolbar: { enabled: false },
 });

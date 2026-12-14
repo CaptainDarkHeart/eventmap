@@ -113,7 +113,7 @@ async function inspect(limit) {
 	};
 	const queue = [...urls];
 	await Promise.all(Array.from({ length: 6 }, async () => { while (queue.length) await one(queue.shift()); }));
-	return { total: urls.length, tally, bad };
+	return { total: urls.length, urls, tally, bad };
 }
 
 function printInspect({ total, tally, bad }) {
@@ -124,6 +124,8 @@ function printInspect({ total, tally, bad }) {
 
 // Weekly health check: compares the last 7 days of search traffic with the 7 before,
 // re-inspects the sitemap, and diffs against the previous run (logs/gsc-last.json).
+// A low indexed share alone is not an alert: new events take Google weeks to pick up.
+// What alerts is a page that WAS indexed dropping out, or a sitemap URL that is broken now.
 // Prints an ALERT line per problem and exits 2 if there is one, so the cron can notify.
 async function check() {
 	const tok = await token();
@@ -144,13 +146,27 @@ async function check() {
 	const alerts = [];
 	if (prev.impressions >= 100 && cur.impressions < prev.impressions * 0.5) alerts.push(`Impressions fell ${prev.impressions} -> ${cur.impressions} week on week`);
 	if (prev.clicks >= 5 && cur.clicks < prev.clicks * 0.5) alerts.push(`Clicks fell ${prev.clicks} -> ${cur.clicks} week on week`);
-	if (res.total && indexed / res.total < 0.8) alerts.push(`Only ${indexed}/${res.total} sitemap URLs indexed (${Math.round((indexed / res.total) * 100)}%)`);
-	if (last && indexed < last.indexed - 10) alerts.push(`Indexed URLs fell ${last.indexed} -> ${indexed} since ${last.date}`);
+	const notIndexed = new Set(res.bad.map((l) => l.split("\t")[1]));
+	const indexedUrls = res.urls.filter((u) => !notIndexed.has(u));
+	// Previously indexed, still in the sitemap, no longer indexed. Pruned events leave the sitemap, so they don't count.
+	const failed = new Set(res.bad.filter((l) => l.startsWith("error ")).map((l) => l.split("\t")[1]));
+	const inSitemap = new Set(res.urls);
+	const dropped = (last?.indexedUrls || []).filter((u) => inSitemap.has(u) && notIndexed.has(u) && !failed.has(u));
+	if (dropped.length > 10) alerts.push(`${dropped.length} previously indexed pages dropped out since ${last.date}, e.g. ${dropped.slice(0, 3).join(" ")}`);
+	// Google's 404 verdicts can be weeks old, so check the live status before alerting.
+	const broken = [];
+	for (const l of res.bad.filter((l) => l.startsWith("Not found"))) {
+		const u = l.split("\t")[1];
+		const status = (await fetch(u, { method: "HEAD", signal: AbortSignal.timeout(15000) }).catch(() => null))?.status;
+		if (status !== 200) broken.push(u);
+	}
+	if (broken.length) alerts.push(`${broken.length} sitemap URLs are broken: ${broken.slice(0, 3).join(" ")}`);
 	if (errors > res.total * 0.1) alerts.push(`${errors} inspection errors, API may be failing`);
 	console.log(`traffic 7d: ${cur.clicks} clicks, ${cur.impressions} impr (prev ${prev.clicks}, ${prev.impressions})`);
 	console.log(`indexed: ${indexed}/${res.total}`);
+	if (dropped.length) console.log(`dropped since last check: ${dropped.length}`);
 	console.table(res.tally);
-	writeFileSync(lastFile, JSON.stringify({ date: ymd(new Date()), indexed, total: res.total, cur, prev }));
+	writeFileSync(lastFile, JSON.stringify({ date: ymd(new Date()), indexed, total: res.total, cur, prev, indexedUrls }));
 	for (const a of alerts) console.log(`ALERT: ${a}`);
 	process.exit(alerts.length ? 2 : 0);
 }
