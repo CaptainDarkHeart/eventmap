@@ -5970,5 +5970,95 @@
     "source": "fintechweekly",
     "url": "https://transactshow.com/",
     "v": 1
+  },
+  {
+    "id": 640,
+    "slug": "nab-show",
+    "name": "NAB Show",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "start": "2027-04-04",
+    "end": "2027-04-07",
+    "tier": "mega",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "techmeme",
+    "url": "https://www.nabshow.com/",
+    "v": 1
+  },
+  {
+    "id": 641,
+    "slug": "isc-west",
+    "name": "ISC West",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "start": "2027-04-05",
+    "end": "2027-04-09",
+    "tier": "mega",
+    "topics": [
+      "security"
+    ],
+    "source": "techmeme",
+    "url": "https://www.iscevents.com/isc/en-us.html",
+    "v": 1
+  },
+  {
+    "id": 642,
+    "slug": "twilio-signal",
+    "name": "Twilio SIGNAL",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-04-13",
+    "end": "2027-04-14",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "techmeme",
+    "url": "https://signal.twilio.com/",
+    "v": 1
+  },
+  {
+    "id": 643,
+    "slug": "atlassian-team",
+    "name": "Atlassian Team '27",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-04-20",
+    "end": "2027-04-22",
+    "tier": "major",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "techmeme",
+    "url": "https://www.atlassian.com/company/events",
+    "v": 1
+  },
+  {
+    "id": 644,
+    "slug": "wearedevelopers-world-congress-north-america",
+    "name": "WeAreDevelopers World Congress North America",
+    "city": "San Jose",
+    "country": "United States",
+    "lat": 37.3382,
+    "lng": -121.8863,
+    "start": "2027-09-28",
+    "end": "2027-09-30",
+    "tier": "major",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "dealroom",
+    "url": "https://www.wearedevelopers.com/world-congress-north-america",
+    "v": 1
   }
 ]
