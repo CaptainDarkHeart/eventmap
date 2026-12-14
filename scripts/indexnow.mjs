@@ -1,5 +1,5 @@
 // Tell IndexNow (Bing, Yandex, Seznam, Naver) about new URLs after a deploy.
-//   node scripts/indexnow.mjs prepare   before deploy: save URLs in dist but not on the live site
+//   node scripts/indexnow.mjs prepare   before deploy: save event URLs added in the last 26h
 //   node scripts/indexnow.mjs submit    after deploy: send the saved URLs
 //   node scripts/indexnow.mjs all       send every URL in dist (one-off)
 // The key is public by design: it is also served at /<key>.txt so engines can verify ownership.
@@ -25,8 +25,10 @@ async function send(urls) {
 try {
 	const mode = process.argv[2];
 	if (mode === "prepare") {
-		const live = new Set(locs(await (await fetch(`https://${HOST}/sitemap-0.xml`)).text()));
-		fs.writeFileSync(SAVED, JSON.stringify(built().filter((u) => !live.has(u))));
+		// New = event pages added in the last 26h (lastmod comes from git history, see astro.config.mjs).
+		const since = Date.now() - 26 * 36e5;
+		const fresh = [...fs.readFileSync("dist/sitemap-0.xml", "utf8").matchAll(/<loc>([^<]+\/events\/[^<]+)<\/loc><lastmod>([^<]+)</g)];
+		fs.writeFileSync(SAVED, JSON.stringify(fresh.filter((m) => Date.parse(m[2]) >= since).map((m) => m[1])));
 	} else if (mode === "submit") {
 		await send(JSON.parse(fs.readFileSync(SAVED, "utf8")));
 	} else if (mode === "all") {

@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -25,19 +26,25 @@ function sitemapAlias() {
 	};
 }
 
-// Event pages keep the lastmod already published on the live site; only new ones get today's date.
-// A lastmod that changes on every daily build teaches Google to ignore it. If the fetch fails,
-// every URL falls back to today.
+// Event pages take their lastmod from the commit that first added the event to events.json, because a
+// date that changes on every daily build teaches Google to ignore it. Needs full git history
+// (fetch-depth: 0 in CI). Fetching the live sitemap instead does not work from GitHub runners.
 const buildTime = new Date().toISOString();
-const published = new Map();
+const added = new Map();
 try {
-	const res = await fetch('https://techeventsmap.com/sitemap-0.xml', { signal: AbortSignal.timeout(10000) });
-	for (const [, loc, mod] of (await res.text()).matchAll(/<loc>([^<]+\/events\/[^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)) published.set(loc, mod);
+	const log = execFileSync('git', ['log', '--reverse', '--format=@%cI', '-p', '-U0', '--', 'src/data/events.json'], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+	let date = buildTime;
+	for (const line of log.split('\n')) {
+		if (line.startsWith('@2')) date = new Date(line.slice(1)).toISOString();
+		const slug = line.match(/^\+\s*"slug":\s*"([^"]+)"/)?.[1];
+		if (slug && !added.has(slug)) added.set(slug, date);
+	}
 } catch {}
+const lastmodFor = (url) => added.get(url.match(/\/events\/([^/]+)\/$/)?.[1]) ?? buildTime;
 
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://techeventsmap.com',
-	integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/contact/'), serialize: (item) => ({ ...item, lastmod: published.get(item.url) ?? buildTime }) }), sitemapAlias()],
+	integrations: [sitemap({ filter: (page) => !page.endsWith('/404/') && !page.endsWith('/contact/'), serialize: (item) => ({ ...item, lastmod: lastmodFor(item.url) }) }), sitemapAlias()],
 	devToolbar: { enabled: false },
 });
