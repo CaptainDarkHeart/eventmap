@@ -6380,5 +6380,21 @@
     "source": "manual",
     "url": "https://show.ibc.org/",
     "v": 1
+  },
+  {
+    "id": 665,
+    "slug": "geneva-ai-summit-2027",
+    "name": "Geneva AI Summit",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "start": "2027-06-21",
+    "end": "2027-06-22",
+    "tier": "major",
+    "topics": ["ai"],
+    "source": "manual",
+    "url": "https://www.bakom.admin.ch/en/geneva-ai-summit-2027-international-summit-on-artificial-intelligence-in-geneva",
+    "v": 1
   }
 ]
