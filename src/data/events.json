@@ -6396,5 +6396,21 @@
     "source": "manual",
     "url": "https://www.bakom.admin.ch/en/geneva-ai-summit-2027-international-summit-on-artificial-intelligence-in-geneva",
     "v": 1
+  },
+  {
+    "id": 666,
+    "slug": "future-of-fintech-2027",
+    "name": "The Future of FinTech",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-06-24",
+    "end": "2027-06-24",
+    "tier": "notable",
+    "topics": ["fintech"],
+    "source": "manual",
+    "url": "https://fstech.co.uk/future-fintech-conference/index.php",
+    "v": 1
   }
 ]
