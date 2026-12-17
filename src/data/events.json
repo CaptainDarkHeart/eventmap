@@ -1578,24 +1578,6 @@
     "v": 1
   },
   {
-    "id": 355,
-    "slug": "world-summit-ai-qatar-2026",
-    "name": "World Summit AI Qatar",
-    "city": "Doha",
-    "country": "Qatar",
-    "lat": 25.2854,
-    "lng": 51.531,
-    "start": "2026-12-15",
-    "end": "2026-12-16",
-    "tier": "notable",
-    "topics": [
-      "ai"
-    ],
-    "source": "lfai",
-    "url": "https://qatar.worldsummit.ai/",
-    "v": 1
-  },
-  {
     "id": 356,
     "slug": "global-ai-show-riyadh-2027",
     "name": "Global AI Show Riyadh",
@@ -2414,25 +2396,6 @@
     ],
     "source": "manual",
     "url": "https://www.redhat.com/en/summit",
-    "v": 1
-  },
-  {
-    "id": 421,
-    "slug": "qcon-ai-new-york-2026",
-    "name": "QCon AI New York",
-    "city": "New York",
-    "country": "United States",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "start": "2026-12-15",
-    "end": "2026-12-16",
-    "tier": "notable",
-    "topics": [
-      "ai",
-      "dev-eng"
-    ],
-    "source": "techmeme",
-    "url": "https://newyork.qcon.ai/",
     "v": 1
   },
   {
@@ -6072,7 +6035,9 @@
     "start": "2027-05-12",
     "end": "2027-05-18",
     "tier": "major",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://us.pycon.org/2027/",
     "v": 1
@@ -6088,7 +6053,9 @@
     "start": "2027-04-05",
     "end": "2027-04-08",
     "tier": "mega",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://www.himssconference.com/",
     "v": 1
@@ -6104,7 +6071,9 @@
     "start": "2027-06-12",
     "end": "2027-06-18",
     "tier": "mega",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://www.infocommshow.org/",
     "v": 1
@@ -6120,7 +6089,9 @@
     "start": "2027-10-04",
     "end": "2027-10-08",
     "tier": "notable",
-    "topics": ["dev-eng"],
+    "topics": [
+      "dev-eng"
+    ],
     "source": "manual",
     "url": "https://gotocph.com/",
     "v": 1
@@ -6136,7 +6107,9 @@
     "start": "2027-09-08",
     "end": "2027-09-10",
     "tier": "mega",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://unbound.hubspot.com/",
     "v": 1
@@ -6152,7 +6125,9 @@
     "start": "2027-09-27",
     "end": "2027-09-30",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://rising.workday.com/us.html",
     "v": 1
@@ -6168,7 +6143,9 @@
     "start": "2027-11-16",
     "end": "2027-11-18",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://rising.workday.com/emea.html",
     "v": 1
@@ -6184,7 +6161,9 @@
     "start": "2027-11-16",
     "end": "2027-11-19",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://messe-muenchen.de/en/events/semicon-europa-2027.html",
     "v": 1
@@ -6200,7 +6179,9 @@
     "start": "2027-03-07",
     "end": "2027-03-11",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "techmeme",
     "url": "https://www.ofcconference.org/",
     "v": 1
@@ -6216,7 +6197,9 @@
     "start": "2027-03-08",
     "end": "2027-03-11",
     "tier": "major",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "techmeme",
     "url": "https://www.satshow.com/",
     "v": 1
@@ -6232,7 +6215,9 @@
     "start": "2027-02-08",
     "end": "2027-02-11",
     "tier": "notable",
-    "topics": ["security"],
+    "topics": [
+      "security"
+    ],
     "source": "techmeme",
     "url": "https://s4xevents.com/",
     "v": 1
@@ -6248,7 +6233,9 @@
     "start": "2027-03-23",
     "end": "2027-03-24",
     "tier": "major",
-    "topics": ["security"],
+    "topics": [
+      "security"
+    ],
     "source": "techmeme",
     "url": "https://iapp.org/conference/iapp-global-summit/",
     "v": 1
@@ -6264,7 +6251,10 @@
     "start": "2027-07-14",
     "end": "2027-07-16",
     "tier": "major",
-    "topics": ["gaming", "dev-eng"],
+    "topics": [
+      "gaming",
+      "dev-eng"
+    ],
     "source": "japanconf",
     "url": "https://cedec.cesa.or.jp/2027/",
     "v": 1
@@ -6280,7 +6270,9 @@
     "start": "2027-03-02",
     "end": "2027-03-05",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "japanconf",
     "url": "https://event.nikkei.com/finsum/",
     "v": 1
@@ -6296,7 +6288,9 @@
     "start": "2027-03-01",
     "end": "2027-03-04",
     "tier": "notable",
-    "topics": ["startup-vc"],
+    "topics": [
+      "startup-vc"
+    ],
     "source": "japanconf",
     "url": "https://industry-co-creation.com/events/icc-fukuoka-2027",
     "v": 1
@@ -6312,7 +6306,9 @@
     "start": "2027-04-21",
     "end": "2027-04-23",
     "tier": "major",
-    "topics": ["ai"],
+    "topics": [
+      "ai"
+    ],
     "source": "japanconf",
     "url": "https://www.nextech-week.jp/spring/ja-jp.html",
     "v": 1
@@ -6328,7 +6324,9 @@
     "start": "2027-09-16",
     "end": "2027-09-20",
     "tier": "mega",
-    "topics": ["gaming"],
+    "topics": [
+      "gaming"
+    ],
     "source": "japanconf",
     "url": "https://tgs.cesa.or.jp/en/",
     "v": 1
@@ -6344,7 +6342,9 @@
     "start": "2027-10-25",
     "end": "2027-10-26",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "manual",
     "url": "https://www.terrapinn.com/exhibition/seamless-africa/index.stm",
     "v": 1
@@ -6360,7 +6360,9 @@
     "start": "2027-06-08",
     "end": "2027-06-10",
     "tier": "notable",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://www.sensorsconverge.com/",
     "v": 1
@@ -6376,7 +6378,9 @@
     "start": "2027-09-10",
     "end": "2027-09-13",
     "tier": "mega",
-    "topics": ["general-tech"],
+    "topics": [
+      "general-tech"
+    ],
     "source": "manual",
     "url": "https://show.ibc.org/",
     "v": 1
@@ -6392,7 +6396,9 @@
     "start": "2027-06-21",
     "end": "2027-06-22",
     "tier": "major",
-    "topics": ["ai"],
+    "topics": [
+      "ai"
+    ],
     "source": "manual",
     "url": "https://www.bakom.admin.ch/en/geneva-ai-summit-2027-international-summit-on-artificial-intelligence-in-geneva",
     "v": 1
@@ -6408,7 +6414,9 @@
     "start": "2027-06-24",
     "end": "2027-06-24",
     "tier": "notable",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "manual",
     "url": "https://fstech.co.uk/future-fintech-conference/index.php",
     "v": 1
@@ -6424,7 +6432,9 @@
     "start": "2027-02-22",
     "end": "2027-03-05",
     "tier": "major",
-    "topics": ["fintech"],
+    "topics": [
+      "fintech"
+    ],
     "source": "manual",
     "url": "https://www.fsa.go.jp/policy/japanfintechweek/2027/index_en.html",
     "v": 1
