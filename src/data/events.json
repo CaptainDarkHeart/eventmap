@@ -6412,5 +6412,21 @@
     "source": "manual",
     "url": "https://fstech.co.uk/future-fintech-conference/index.php",
     "v": 1
+  },
+  {
+    "id": 667,
+    "slug": "japan-fintech-week-2027",
+    "name": "Japan FinTech Week",
+    "city": "Tokyo",
+    "country": "Japan",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "start": "2027-02-22",
+    "end": "2027-03-05",
+    "tier": "major",
+    "topics": ["fintech"],
+    "source": "manual",
+    "url": "https://www.fsa.go.jp/policy/japanfintechweek/2027/index_en.html",
+    "v": 1
   }
 ]
