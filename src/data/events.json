@@ -1148,24 +1148,6 @@
     "v": 1
   },
   {
-    "id": 206,
-    "slug": "startup-japan-expo-2026-winter",
-    "name": "Startup JAPAN EXPO 2026 Winter",
-    "city": "Tokyo",
-    "country": "Japan",
-    "lat": 35.6762,
-    "lng": 139.6503,
-    "start": "2026-12-16",
-    "end": "2026-12-17",
-    "tier": "notable",
-    "topics": [
-      "startup-vc"
-    ],
-    "source": "japanconf",
-    "url": "https://eight-event.8card.net/lp/startup-japan/2026winter/",
-    "v": 1
-  },
-  {
     "id": 207,
     "slug": "interop-tokyo-2027",
     "name": "Interop Tokyo",
