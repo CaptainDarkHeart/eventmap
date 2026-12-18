@@ -6438,5 +6438,61 @@
     "source": "manual",
     "url": "https://www.fsa.go.jp/policy/japanfintechweek/2027/index_en.html",
     "v": 1
+  },
+  {
+    "id": 668,
+    "slug": "embedded-vision-summit-2027",
+    "name": "Embedded Vision Summit",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-02-02",
+    "end": "2027-02-04",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "dev-eng"
+    ],
+    "source": "techmeme",
+    "url": "https://embeddedvisionsummit.com/",
+    "v": 1
+  },
+  {
+    "id": 669,
+    "slug": "montgomery-summit-2027",
+    "name": "The Montgomery Summit",
+    "city": "Santa Monica",
+    "country": "United States",
+    "lat": 34.0195,
+    "lng": -118.4912,
+    "start": "2027-03-09",
+    "end": "2027-03-10",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "techmeme",
+    "url": "https://montgomerysummit.com/",
+    "v": 1
+  },
+  {
+    "id": 670,
+    "slug": "bloomberg-tech-2027",
+    "name": "Bloomberg Tech",
+    "city": "San Francisco",
+    "country": "United States",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "start": "2027-05-25",
+    "end": "2027-05-26",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "ai"
+    ],
+    "source": "techmeme",
+    "url": "https://events.bloomberglive.com/event/TechSanFrancisco2027/summary",
+    "v": 1
   }
 ]
