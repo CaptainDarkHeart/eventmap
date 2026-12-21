@@ -6476,5 +6476,77 @@
     "source": "techmeme",
     "url": "https://events.bloomberglive.com/event/TechSanFrancisco2027/summary",
     "v": 1
+  },
+  {
+    "id": 671,
+    "slug": "wsj-future-of-everything-2027",
+    "name": "WSJ The Future of Everything",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-04-19",
+    "end": "2027-04-20",
+    "tier": "notable",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "techmeme",
+    "url": "https://futureofeverything.wsj.com/",
+    "v": 1
+  },
+  {
+    "id": 672,
+    "slug": "jcon-europe-2027",
+    "name": "JCON Europe",
+    "city": "Cologne",
+    "country": "Germany",
+    "lat": 50.9375,
+    "lng": 6.9603,
+    "start": "2027-04-26",
+    "end": "2027-04-29",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://2027.europe.jcon.one/",
+    "v": 1
+  },
+  {
+    "id": 673,
+    "slug": "ai-for-good-global-summit-2027",
+    "name": "AI for Good Global Summit",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "start": "2027-06-21",
+    "end": "2027-06-24",
+    "tier": "major",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://aiforgood.itu.int/summit27/",
+    "v": 1
+  },
+  {
+    "id": 674,
+    "slug": "identiverse-2027",
+    "name": "Identiverse",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "start": "2027-06-28",
+    "end": "2027-07-01",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://events.identiverse.com/2027",
+    "v": 1
   }
 ]
