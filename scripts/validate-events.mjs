@@ -51,6 +51,7 @@ for (const [i, ev] of events.entries()) {
 	if (!ev.name) errors.push(`${ctx}: missing name`);
 	if (!ev.city) errors.push(`${ctx}: missing city`);
 	if (!ev.country) errors.push(`${ctx}: missing country`);
+	if ([ev.name, ev.city, ev.country, ev.url].some((v) => /[<>]/.test(v ?? ""))) errors.push(`${ctx}: name, city, country and url must not contain < or >`);
 
 	if (typeof ev.lat !== "number" || ev.lat < -90 || ev.lat > 90) errors.push(`${ctx}: lat out of range or not a number`);
 	if (typeof ev.lng !== "number" || ev.lng < -180 || ev.lng > 180) errors.push(`${ctx}: lng out of range or not a number`);

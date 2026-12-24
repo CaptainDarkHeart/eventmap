@@ -33,8 +33,10 @@ export function makeSlug(name, start) {
 	return new RegExp(`(^|-)${year}($|-)`).test(base) ? base : `${base}-${year}`;
 }
 
+// Keeps letters in every script: stripping to a-z left non-Latin names empty,
+// and every page "includes" an empty string.
 function normalise(str) {
-	return str.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+	return str.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu, "");
 }
 
 function isPrivateHost(hostname) {
@@ -103,7 +105,8 @@ export async function verifyUrlAndDates({ name, url, start }) {
 		.replace(/&nbsp;|&#160;/g, " ")
 		.replace(/\s+/g, " ");
 
-	if (!normalise(text + " " + parsed.hostname).includes(normalise(name))) {
+	const wanted = normalise(name);
+	if (!wanted || !normalise(text + " " + parsed.hostname).includes(wanted)) {
 		return { ok: false, reason: "Event name not found on the page." };
 	}
 	if (!pageMentionsDate(text, start)) {
@@ -258,6 +261,8 @@ export async function autoAdd(env, sub) {
 
 	const topics = sub.topics.filter((t) => VALID_TOPICS.has(t));
 	if (!topics.length) return { ok: false, reason: "No valid topic selected." };
+
+	if (!slugify(sub.name)) return { ok: false, reason: "Name has no Latin letters or numbers to build a page address from, add by hand." };
 
 	const verified = await verifyUrlAndDates(sub);
 	if (!verified.ok) return verified;

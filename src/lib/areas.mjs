@@ -14,6 +14,20 @@ export const canonCountry = (c) => COUNTRY_ALIASES[c] || c;
 export const slugify = (s) =>
 	s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+// "Sao Paulo" and "São Paulo" are one city: group under the commonest spelling.
+// Two spellings as separate groups share a slug and stop the build.
+const cityId = (e) => `${slugify(e.city)}|${canonCountry(e.country)}`;
+export function citySpellings(list) {
+	const counts = new Map();
+	for (const e of list) {
+		const c = counts.get(cityId(e)) ?? counts.set(cityId(e), new Map()).get(cityId(e));
+		c.set(e.city, (c.get(e.city) || 0) + 1);
+	}
+	return new Map([...counts].map(([id, c]) => [id, [...c].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0]]));
+}
+const spellings = citySpellings(events);
+export const canonCity = (e) => spellings.get(cityId(e)) ?? e.city;
+
 const the = (n) => (n === "Middle East" ? "the Middle East" : n);
 const TIER_RANK = { mega: 3, major: 2, notable: 1 };
 
@@ -30,7 +44,7 @@ export const TYPES = {
 	cities: {
 		label: "Cities",
 		single: "city",
-		keys: (e) => [`${e.city}|${canonCountry(e.country)}`],
+		keys: (e) => [`${canonCity(e)}|${canonCountry(e.country)}`],
 		nameOf: (k) => k.split("|")[0],
 		title: (n) => `Tech events in ${n}`,
 		scope: (n) => `in ${n}`,
@@ -104,7 +118,7 @@ function summarise(type, key, es) {
 	const tiers = { mega: 0, major: 0, notable: 0 };
 	for (const e of es) {
 		cty.set(canonCountry(e.country), (cty.get(canonCountry(e.country)) || 0) + 1);
-		cit.set(e.city, (cit.get(e.city) || 0) + 1);
+		cit.set(canonCity(e), (cit.get(canonCity(e)) || 0) + 1);
 		e.topics.forEach((x) => top_.set(x, (top_.get(x) || 0) + 1));
 		tiers[e.tier]++;
 	}

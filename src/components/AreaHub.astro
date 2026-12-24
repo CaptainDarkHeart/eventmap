@@ -113,11 +113,13 @@ const today = new Date().toISOString().slice(0, 10);
 	}
 	.hub-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+		grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
 		gap: 12px;
 		margin: 4px 0 24px;
 	}
 	.hub-card {
+		min-width: 0;
+		overflow-wrap: anywhere;
 		display: flex;
 		flex-direction: column;
 		justify-content: space-between;
@@ -137,6 +139,7 @@ const today = new Date().toISOString().slice(0, 10);
 		gap: 10px;
 	}
 	.hub-name {
+		min-width: 0;
 		font-size: 17.5px;
 		font-weight: 700;
 		line-height: 1.25;

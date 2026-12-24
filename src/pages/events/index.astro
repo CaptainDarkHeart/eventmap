@@ -1,4 +1,5 @@
 ---
+import { jsonScript } from "../../lib/json-script.mjs";
 import Layout from "../../layouts/Layout.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import { TOPICS, TIERS } from "../../lib/topics";
@@ -37,7 +38,7 @@ function fmtDate(s: string, e: string) {
 }
 ---
 <Layout title="All events | Tech Events Map" description="Open source directory of tech, startup, AI and fintech events worldwide, listed by date." breadcrumbs={[{ name: "Home", path: "/" }, { name: "All events", path: "/events/" }]}>
-	<script is:inline type="application/ld+json" set:html={JSON.stringify({
+	<script is:inline type="application/ld+json" set:html={jsonScript({
 		"@context": "https://schema.org",
 		"@type": "ItemList",
 		itemListElement: sorted.slice(0, 50).map((ev, i) => ({
@@ -496,7 +497,7 @@ function fmtDate(s: string, e: string) {
 		flex-wrap: wrap;
 		gap: 5px;
 	}
-	.filter-tag {
+	.filter-tag:not(.active) {
 		background: var(--bg);
 	}
 	.empty {
@@ -646,6 +647,7 @@ function fmtDate(s: string, e: string) {
 		color: var(--accent);
 	}
 	.topic-badges {
+		min-width: 150px;
 		display: flex;
 		flex-wrap: wrap;
 		gap: 5px;
@@ -696,6 +698,15 @@ function fmtDate(s: string, e: string) {
 		margin-left: 5px;
 	}
 
+	tbody th,
+	.loc-cell {
+		overflow-wrap: anywhere;
+	}
+	tbody th a {
+		display: inline-block;
+		min-width: 14ch;
+	}
+
 	@container (width < 700px) {
 		table, thead, tbody, tr, th, td {
 			display: block;
@@ -731,6 +742,9 @@ function fmtDate(s: string, e: string) {
 			font-family: var(--font);
 			font-weight: 400;
 			color: var(--text-dim);
+		}
+		.topic-badges {
+			min-width: 0;
 		}
 		.cal-col {
 			text-align: left;

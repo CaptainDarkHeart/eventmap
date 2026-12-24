@@ -1,4 +1,5 @@
 ---
+import { jsonScript } from "../lib/json-script.mjs";
 import SiteHeader from "../components/SiteHeader.astro";
 import eventsData from "../data/events.json";
 import { regionsFor } from "../lib/regions.js";
@@ -32,7 +33,7 @@ const cartoKey = import.meta.env.PUBLIC_CARTO_KEY;
 <meta name="twitter:title" content="Tech Events Map | Global startup &amp; tech conferences">
 <meta name="twitter:description" content="An open source interactive map of tech, startup, AI, fintech and developer conferences around the world.">
 <meta name="twitter:image" content="https://techeventsmap.com/og-image.png">
-<script is:inline type="application/ld+json" set:html={JSON.stringify({
+<script is:inline type="application/ld+json" set:html={jsonScript({
 	"@context": "https://schema.org",
 	"@graph": [
 		{
@@ -94,7 +95,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);height:100dv
 .search-input{width:100%;background:var(--bg);border:1px solid var(--border);color:var(--text);font-family:var(--font);font-size:15px;padding:7px 10px;border-radius:4px;outline:none}
 .search-input::placeholder{color:var(--text-dim)}
 .search-input:focus{border-color:var(--accent)}
-.area-banner{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;background:color-mix(in srgb,var(--accent) 10%,var(--surface));border-bottom:1px solid var(--border);font-family:var(--font);font-size:12.5px}
+.area-banner{overflow-wrap:anywhere;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;background:color-mix(in srgb,var(--accent) 10%,var(--surface));border-bottom:1px solid var(--border);font-family:var(--font);font-size:12.5px}
 .area-banner a{color:var(--accent);text-decoration:none;font-weight:700}
 .event-list{flex:1;overflow-y:auto;padding:8px}
 .event-list::-webkit-scrollbar{width:5px}
@@ -104,9 +105,9 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);height:100dv
 .event-card:hover{background:var(--surface);border-color:var(--text-dim)}
 .event-card.selected{background:var(--surface);border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
 .event-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
-.event-card .name{font-size:16px;font-weight:700;display:flex;align-items:center;gap:6px;line-height:1.25}
+.event-card .name{font-size:16px;font-weight:700;display:flex;align-items:center;gap:6px;line-height:1.25;min-width:0;overflow-wrap:anywhere}
 .event-card .name .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
-.event-card .meta{font-family:var(--font);font-size:12.5px;color:var(--text-dim);margin-bottom:6px}
+.event-card .meta{overflow-wrap:anywhere;font-family:var(--font);font-size:12.5px;color:var(--text-dim);margin-bottom:6px}
 .event-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .event-card .tags{display:flex;flex-wrap:wrap;gap:4px}
 .event-card .card-links{font-family:var(--font);font-size:12px;flex-shrink:0}
@@ -135,7 +136,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--text);height:100dv
 html.dark .leaflet-control-attribution{background:rgba(14,14,14,0.8)!important}
 .leaflet-control-attribution a{color:var(--text-dim)!important}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--text)}
-.leaflet-popup-content{font-family:var(--font);font-size:15px}
+.leaflet-popup-content{overflow-wrap:anywhere;font-family:var(--font);font-size:15px}
 .leaflet-popup-content a{color:var(--accent)}
 .popup-links{margin-top:6px;font-size:13.5px}
 .map-floating-bar{position:absolute;bottom:20px;right:20px;z-index:800;display:flex;align-items:center;gap:8px}
@@ -174,7 +175,7 @@ html.dark .leaflet-control-attribution{background:rgba(14,14,14,0.8)!important}
   }
   .leaflet-control-zoom{display:none!important}
   .map-floating-bar{left:16px;right:16px;bottom:16px;justify-content:space-between}
-  .drawer-toggle-btn{display:inline-flex;background:var(--accent);border-color:var(--accent);color:var(--bg)}
+  .drawer-toggle-btn{display:inline-flex;white-space:nowrap;background:var(--accent);border-color:var(--accent);color:var(--bg)}
   .drawer-toggle-btn:hover{color:var(--bg);opacity:0.92}
 }
 </style>
@@ -238,7 +239,7 @@ html.dark .leaflet-control-attribution{background:rgba(14,14,14,0.8)!important}
   <div class="map-container">
     <div id="map"></div>
     <div class="map-floating-bar">
-      <button id="open-drawer" class="list-link drawer-toggle-btn" type="button">Filter &amp; List (<span id="mobile-count">{events.length}</span>)</button>
+      <button id="open-drawer" class="list-link drawer-toggle-btn" type="button"><span>Filter &amp; List (<span id="mobile-count">{events.length}</span>)</span></button>
       <a class="list-link" href="/events/">Table view &rarr;</a>
     </div>
   </div>
@@ -304,6 +305,10 @@ let tileLayer = L.tileLayer(tileUrl(document.documentElement.classList.contains(
   maxZoom: 19,
 }).addTo(map);
 
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
 function fmtDate(s, e) {
   const opts = { month: "short", day: "numeric" };
   const sd = new Date(s + "T00:00:00");
@@ -363,9 +368,9 @@ const items = sorted.map((ev) => {
   const marker = L.circleMarker([plotLat, plotLng], {
     radius, color, weight: 1.5, fillColor: color, fillOpacity: 0.8,
   });
-  const url = ev.url ? `<a href="${outboundUrl(ev.url, ev.slug)}" target="_blank" rel="noopener">${ev.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</a>` : "";
+  const url = ev.url ? `<a href="${esc(outboundUrl(ev.url, ev.slug))}" target="_blank" rel="noopener">${esc(ev.url.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : "";
   const links = `<div class="popup-links"><a href="/events/${ev.slug}/">Details</a> &middot; <a href="${gcalLink(ev)}" target="_blank" rel="noopener">+ Google Calendar</a></div>`;
-  marker.bindPopup(`<strong>${ev.name}</strong><br/>${ev.city}, ${ev.country}<br/>${fmtDate(ev.start, ev.end)}${url ? "<br/>" + url : ""}${links}`);
+  marker.bindPopup(`<strong>${esc(ev.name)}</strong><br/>${esc(ev.city)}, ${esc(ev.country)}<br/>${fmtDate(ev.start, ev.end)}${url ? "<br/>" + url : ""}${links}`);
   marker.addTo(map);
   marker.on("click", () => selectCard(ev.slug));
 
@@ -394,10 +399,10 @@ const items = sorted.map((ev) => {
   card.id = `card-${ev.slug}`;
   card.innerHTML = `
     <div class="event-card-top">
-      <div class="name"><span class="dot" style="background:${color}"></span>${ev.name}</div>
+      <div class="name"><span class="dot" style="background:${color}"></span>${esc(ev.name)}</div>
       <span class="mini-tag ${ev.tier}">${TIER_LABEL[ev.tier]}</span>
     </div>
-    <div class="meta">${fmtDate(ev.start, ev.end)} &middot; ${ev.city}, ${ev.country}</div>
+    <div class="meta">${fmtDate(ev.start, ev.end)} &middot; ${esc(ev.city)}, ${esc(ev.country)}</div>
     <div class="event-card-bottom">
       <div class="tags">${topicBadges}</div>
       <div class="card-links"><a href="/events/${ev.slug}/">Details &rarr;</a></div>
@@ -467,7 +472,7 @@ if (state.area) {
   const label = state.area.split(":")[1].split("|")[0];
   const chip = document.createElement("div");
   chip.className = "area-banner";
-  chip.innerHTML = `<span>Scoped: <strong>${label}</strong></span><a href="/">Show all &times;</a>`;
+  chip.innerHTML = `<span>Scoped: <strong>${esc(label)}</strong></span><a href="/">Show all &times;</a>`;
   listEl.parentNode.insertBefore(chip, listEl);
   fitToVisible();
 }

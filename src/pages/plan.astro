@@ -1,4 +1,5 @@
 ---
+import { jsonScript } from "../lib/json-script.mjs";
 import Layout from "../layouts/Layout.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import { TOPICS } from "../lib/topics";
@@ -142,7 +143,7 @@ const cities = [...new Set(events.map((e) => e.city))].sort((a, b) => a.localeCo
 		</div>
 	</main>
 
-	<script is:inline type="application/json" id="events-data" set:html={JSON.stringify(slim)} />
+	<script is:inline type="application/json" id="events-data" set:html={jsonScript(slim)} />
 </Layout>
 
 <script>

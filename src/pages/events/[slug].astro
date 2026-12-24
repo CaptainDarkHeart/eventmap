@@ -1,17 +1,18 @@
 ---
+import { jsonScript } from "../../lib/json-script.mjs";
 import Layout from "../../layouts/Layout.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import { TOPICS, TIERS } from "../../lib/topics";
 import { outboundUrl } from "../../lib/utm";
 import events from "../../data/events.json";
-import { groupsFor, slugify, canonCountry } from "../../lib/areas.mjs";
+import { groupsFor, slugify, canonCountry, canonCity } from "../../lib/areas.mjs";
 
 export function getStaticPaths() {
 	return events.map((ev) => ({ params: { slug: ev.slug }, props: { ev } }));
 }
 
 const { ev } = Astro.props;
-const cityHref = groupsFor("cities").some((g) => g.key === `${ev.city}|${canonCountry(ev.country)}`) ? `/cities/${slugify(ev.city)}/` : null;
+const cityHref = groupsFor("cities").some((g) => g.key === `${canonCity(ev)}|${canonCountry(ev.country)}`) ? `/cities/${slugify(ev.city)}/` : null;
 const countryHref = groupsFor("countries").some((g) => g.key === canonCountry(ev.country)) ? `/countries/${slugify(canonCountry(ev.country))}/` : null;
 
 function fmtDate(s: string, e: string) {
@@ -71,7 +72,7 @@ const year = String(new Date(ev.start + "T00:00:00Z").getUTCFullYear());
 const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(ev.name)}&dates=${ymd(ev.start)}/${ymd(addDay(ev.end))}&details=${encodeURIComponent(ev.url || `https://techeventsmap.com/events/${ev.slug}/`)}&location=${encodeURIComponent(`${ev.city}, ${ev.country}`)}`;
 ---
 <Layout title={`${ev.name.includes(year) ? ev.name : `${ev.name} ${year}`}: dates, location | Tech Events Map`} description={`${ev.name} runs ${fmtDate(ev.start, ev.end)} in ${ev.city}, ${ev.country}. ${topicLabels.join(", ")} event. Add it to your calendar and see other events nearby.`} jsonLd={{ "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} breadcrumbs={[{ name: "Home", path: "/" }, { name: "All events", path: "/events/" }, { name: ev.name, path: `/events/${ev.slug}/` }]}>
-	<script is:inline type="application/ld+json" set:html={JSON.stringify({
+	<script is:inline type="application/ld+json" set:html={jsonScript({
 		"@context": "https://schema.org",
 		"@type": "Event",
 		name: ev.name,
@@ -218,6 +219,19 @@ const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&tex
 </Layout>
 
 <style>
+	.crumbs,
+	h1,
+	.summary,
+	.fact-val,
+	.source-note,
+	.faq-card,
+	.related-col li {
+		overflow-wrap: anywhere;
+	}
+	.dossier-main,
+	.dossier-side {
+		min-width: 0;
+	}
 	.dossier-grid {
 		display: grid;
 		grid-template-columns: minmax(0, 1fr) 320px;
@@ -382,7 +396,7 @@ const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&tex
 	}
 	.related-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
 		gap: 20px;
 	}
 	.related-col h2 {
@@ -428,7 +442,7 @@ const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&tex
 	}
 	@media (max-width: 860px) {
 		.dossier-grid {
-			grid-template-columns: 1fr;
+			grid-template-columns: minmax(0, 1fr);
 		}
 		.dossier-side {
 			position: static;

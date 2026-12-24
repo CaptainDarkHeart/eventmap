@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { geocode, makeSlug, distanceKm } from "../worker/autoadd.js";
+import { geocode, makeSlug, distanceKm, verifyUrlAndDates, autoAdd } from "../worker/autoadd.js";
 
 const json = (data, ok = true, status = 200) => ({ ok, status, json: async () => data });
 
@@ -40,4 +40,21 @@ test("geocode fails safe when the second geocoder is down", async () => {
 	const down = async (url) => (String(url).includes("nominatim") ? json([SANTA_CLARA_CITY]) : json({}, false, 503));
 	const r = await geocode("Santa Clara", "United States", down);
 	assert.equal(r.ok, false);
+});
+
+const page = (body) => async () => ({ ok: true, url: "https://example.com/", text: async () => body });
+
+test("a non-Latin name must really appear on the page", async (t) => {
+	t.mock.method(globalThis, "fetch", page("<p>Unrelated page, 5 May 2027</p>"));
+	const sub = { url: "https://example.com/", start: "2027-05-05" };
+	assert.equal((await verifyUrlAndDates({ ...sub, name: "東京テックサミット" })).ok, false);
+	assert.equal((await verifyUrlAndDates({ ...sub, name: "!!!" })).ok, false);
+	t.mock.method(globalThis, "fetch", page("<p>東京テックサミット, 5 May 2027</p>"));
+	assert.equal((await verifyUrlAndDates({ ...sub, name: "東京テックサミット" })).ok, true);
+});
+
+test("a name with nothing to build a slug from goes to manual review", async () => {
+	const r = await autoAdd({ GITHUB_TOKEN: "x" }, { name: "東京", start: "2099-05-05", topics: ["ai"] });
+	assert.equal(r.ok, false);
+	assert.match(r.reason, /by hand/);
 });

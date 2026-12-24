@@ -1,4 +1,5 @@
 ---
+import { jsonScript } from "../lib/json-script.mjs";
 import SiteFooter from "../components/SiteFooter.astro";
 
 interface Props {
@@ -60,7 +61,7 @@ const ogImageURL = new URL(image, Astro.site);
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content={ogImageURL} />
 
-		<script is:inline type="application/ld+json" set:html={JSON.stringify({
+		<script is:inline type="application/ld+json" set:html={jsonScript({
 			"@context": "https://schema.org",
 			"@type": "WebSite",
 			name: "Tech Events Map",
@@ -68,7 +69,7 @@ const ogImageURL = new URL(image, Astro.site);
 			description: "An open source interactive map of tech, startup, AI and fintech conferences worldwide.",
 		})} />
 
-		{extraLd.map((o) => <script is:inline type="application/ld+json" set:html={JSON.stringify(o)} />)}
+		{extraLd.map((o) => <script is:inline type="application/ld+json" set:html={jsonScript(o)} />)}
 
 		<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
 		<script is:inline>

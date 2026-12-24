@@ -124,6 +124,9 @@ async function handleSubmitEvent(request, env) {
 	if (!/^https?:\/\/\S+\.\S+/.test(url)) {
 		return json({ ok: false, error: "Please give a full website URL, starting with https://" }, 400);
 	}
+	if ([name, url, city, country].some((v) => /[<>]/.test(v))) {
+		return json({ ok: false, error: "Please remove the < and > characters." }, 400);
+	}
 	if (submitterEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(submitterEmail)) {
 		return json({ ok: false, error: "That doesn't look like a valid email." }, 400);
 	}
