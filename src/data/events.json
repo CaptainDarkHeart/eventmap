@@ -6530,5 +6530,23 @@
     "source": "manual",
     "url": "https://events.identiverse.com/2027",
     "v": 1
+  },
+  {
+    "id": 675,
+    "slug": "billington-cybersecurity-summit-2027",
+    "name": "Billington Cybersecurity Summit",
+    "city": "Washington DC",
+    "country": "United States",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "start": "2027-09-07",
+    "end": "2027-09-09",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://billingtoncybersecurity.com/",
+    "v": 1
   }
 ]
