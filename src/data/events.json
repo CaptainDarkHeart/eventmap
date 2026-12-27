@@ -6548,5 +6548,533 @@
     "source": "manual",
     "url": "https://billingtoncybersecurity.com/",
     "v": 1
+  },
+  {
+    "id": 676,
+    "slug": "pocket-gamer-connects-london-2027",
+    "name": "Pocket Gamer Connects London",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-01-18",
+    "end": "2027-01-19",
+    "tier": "notable",
+    "topics": [
+      "gaming"
+    ],
+    "source": "dealroom",
+    "url": "https://www.pgconnects.com/london/",
+    "v": 1
+  },
+  {
+    "id": 677,
+    "slug": "tech-and-fest-2027",
+    "name": "tech&fest",
+    "city": "Grenoble",
+    "country": "France",
+    "lat": 45.1885,
+    "lng": 5.7245,
+    "start": "2027-02-03",
+    "end": "2027-02-04",
+    "tier": "mega",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.tech-fest.fr/",
+    "v": 1
+  },
+  {
+    "id": 678,
+    "slug": "plan-b-forum-el-salvador-2027",
+    "name": "Plan ₿ Forum El Salvador",
+    "city": "San Salvador",
+    "country": "El Salvador",
+    "lat": 13.6929,
+    "lng": -89.2182,
+    "start": "2027-01-29",
+    "end": "2027-01-30",
+    "tier": "notable",
+    "topics": [
+      "crypto"
+    ],
+    "source": "startupstash",
+    "url": "https://planb.sv/",
+    "v": 1
+  },
+  {
+    "id": 679,
+    "slug": "bharat-fintech-summit-2027",
+    "name": "Bharat Fintech Summit",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "start": "2027-02-10",
+    "end": "2027-02-11",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://bharatfintechsummit.com/",
+    "v": 1
+  },
+  {
+    "id": 680,
+    "slug": "djangocon-europe-2027",
+    "name": "DjangoCon Europe",
+    "city": "Innsbruck",
+    "country": "Austria",
+    "lat": 47.2692,
+    "lng": 11.4041,
+    "start": "2027-02-17",
+    "end": "2027-02-21",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://2027.djangocon.eu/",
+    "v": 1
+  },
+  {
+    "id": 681,
+    "slug": "nullcon-goa-2027",
+    "name": "Nullcon Goa",
+    "city": "Goa",
+    "country": "India",
+    "lat": 15.4909,
+    "lng": 73.8278,
+    "start": "2027-02-24",
+    "end": "2027-02-28",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "startupstash",
+    "url": "https://nullcon.net/event/nullcon-goa-2027/",
+    "v": 1
+  },
+  {
+    "id": 682,
+    "slug": "def-con-singapore-2-2027",
+    "name": "DEF CON Singapore 2",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-03-04",
+    "end": "2027-03-06",
+    "tier": "major",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://defcon.org/html/defcon-singapore-2/dc-singapore-2-index.html",
+    "v": 1
+  },
+  {
+    "id": 683,
+    "slug": "money-motion-2027",
+    "name": "Money Motion",
+    "city": "Zagreb",
+    "country": "Croatia",
+    "lat": 45.815,
+    "lng": 15.9819,
+    "start": "2027-03-10",
+    "end": "2027-03-11",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.money-motion.eu/",
+    "v": 1
+  },
+  {
+    "id": 684,
+    "slug": "supernova-antwerp-2027",
+    "name": "SuperNova",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "lat": 51.2194,
+    "lng": 4.4025,
+    "start": "2027-03-14",
+    "end": "2027-03-20",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://supernovafest.eu/",
+    "v": 1
+  },
+  {
+    "id": 685,
+    "slug": "cloudfest-2027",
+    "name": "CloudFest",
+    "city": "Rust",
+    "country": "Germany",
+    "lat": 48.266,
+    "lng": 7.722,
+    "start": "2027-03-15",
+    "end": "2027-03-18",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "dev-eng"
+    ],
+    "source": "dealroom",
+    "url": "https://www.cloudfest.com/",
+    "v": 1
+  },
+  {
+    "id": 686,
+    "slug": "inclusive-fintech-forum-2027",
+    "name": "Inclusive FinTech Forum",
+    "city": "Kigali",
+    "country": "Rwanda",
+    "lat": -1.9441,
+    "lng": 30.0619,
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.inclusivefintechforum.com/",
+    "v": 1
+  },
+  {
+    "id": 687,
+    "slug": "devnexus-2027",
+    "name": "Devnexus",
+    "city": "Atlanta",
+    "country": "United States",
+    "lat": 33.749,
+    "lng": -84.388,
+    "start": "2027-03-29",
+    "end": "2027-03-31",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://devnexus.com/",
+    "v": 1
+  },
+  {
+    "id": 688,
+    "slug": "laracon-eu-2027",
+    "name": "Laracon EU",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-04-05",
+    "end": "2027-04-07",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://laracon.eu/",
+    "v": 1
+  },
+  {
+    "id": 689,
+    "slug": "cyberuk-2027",
+    "name": "CYBERUK",
+    "city": "Liverpool",
+    "country": "United Kingdom",
+    "lat": 53.4084,
+    "lng": -2.9916,
+    "start": "2027-05-11",
+    "end": "2027-05-13",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.cyberuk.uk/",
+    "v": 1
+  },
+  {
+    "id": 690,
+    "slug": "european-identity-and-cloud-conference-2027",
+    "name": "European Identity and Cloud Conference (EIC)",
+    "city": "Berlin",
+    "country": "Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "start": "2027-05-11",
+    "end": "2027-05-14",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.kuppingercole.com/events/eic2027",
+    "v": 1
+  },
+  {
+    "id": 691,
+    "slug": "impact-poznan-2027",
+    "name": "Impact'27",
+    "city": "Poznań",
+    "country": "Poland",
+    "lat": 52.4064,
+    "lng": 16.9252,
+    "start": "2027-05-12",
+    "end": "2027-05-13",
+    "tier": "major",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://impactcee.com/impact27/",
+    "v": 1
+  },
+  {
+    "id": 692,
+    "slug": "insurenxt-2027",
+    "name": "insureNXT",
+    "city": "Cologne",
+    "country": "Germany",
+    "lat": 50.9375,
+    "lng": 6.9603,
+    "start": "2027-05-12",
+    "end": "2027-05-13",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.insurenxt.com/en/",
+    "v": 1
+  },
+  {
+    "id": 693,
+    "slug": "nordic-fintech-summit-2027",
+    "name": "Nordic Fintech Summit",
+    "city": "Helsinki",
+    "country": "Finland",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "start": "2027-05-13",
+    "end": "2027-05-13",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://www.nordicfintechsummit.com/",
+    "v": 1
+  },
+  {
+    "id": 694,
+    "slug": "upstream-festival-2027",
+    "name": "Upstream Festival",
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "lat": 51.9244,
+    "lng": 4.4777,
+    "start": "2027-05-20",
+    "end": "2027-05-20",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.upstreamfestival.com/",
+    "v": 1
+  },
+  {
+    "id": 695,
+    "slug": "ai-week-milan-2027",
+    "name": "AI Week",
+    "city": "Milan",
+    "country": "Italy",
+    "lat": 45.4642,
+    "lng": 9.19,
+    "start": "2027-05-25",
+    "end": "2027-05-26",
+    "tier": "mega",
+    "topics": [
+      "ai"
+    ],
+    "source": "dealroom",
+    "url": "https://www.aiweek.it/",
+    "v": 1
+  },
+  {
+    "id": 696,
+    "slug": "seamless-middle-east-2027",
+    "name": "Seamless Middle East",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "start": "2027-05-25",
+    "end": "2027-05-26",
+    "tier": "major",
+    "topics": [
+      "fintech"
+    ],
+    "source": "dealroom",
+    "url": "https://www.terrapinn.com/exhibition/seamless-middle-east/",
+    "v": 1
+  },
+  {
+    "id": 697,
+    "slug": "black-hat-mea-2027",
+    "name": "Black Hat MEA",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": 24.7136,
+    "lng": 46.6753,
+    "start": "2027-05-31",
+    "end": "2027-06-02",
+    "tier": "mega",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://blackhatmea.com/",
+    "v": 1
+  },
+  {
+    "id": 698,
+    "slug": "devopscon-london-2027",
+    "name": "DevOpsCon London",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-06-07",
+    "end": "2027-06-11",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "confstech",
+    "url": "https://devopscon.io/london/",
+    "v": 1
+  },
+  {
+    "id": 699,
+    "slug": "ldx3-london-2027",
+    "name": "LDX3 London",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-06-28",
+    "end": "2027-06-29",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://leaddev.com/leaddev-london/",
+    "v": 1
+  },
+  {
+    "id": 700,
+    "slug": "develop-brighton-2027",
+    "name": "Develop:Brighton",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "lat": 50.8225,
+    "lng": -0.1372,
+    "start": "2027-07-13",
+    "end": "2027-07-15",
+    "tier": "major",
+    "topics": [
+      "gaming",
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://www.developconference.com/",
+    "v": 1
+  },
+  {
+    "id": 701,
+    "slug": "ldx3-new-york-2027",
+    "name": "LDX3 New York",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-09-08",
+    "end": "2027-09-09",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "startupstash",
+    "url": "https://leaddev.com/leaddev-new-york/",
+    "v": 1
+  },
+  {
+    "id": 702,
+    "slug": "hong-kong-fintech-week-2027",
+    "name": "Hong Kong FinTech Week x StartmeupHK",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "start": "2027-11-01",
+    "end": "2027-11-05",
+    "tier": "mega",
+    "topics": [
+      "fintech",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://www.fintechweek.hk/",
+    "v": 1
+  },
+  {
+    "id": 703,
+    "slug": "forrester-security-risk-forum-2027",
+    "name": "Forrester Security & Risk Forum",
+    "city": "Washington DC",
+    "country": "United States",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "start": "2027-11-16",
+    "end": "2027-11-17",
+    "tier": "notable",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.forrester.com/event/security-risk/",
+    "v": 1
+  },
+  {
+    "id": 704,
+    "slug": "the-ai-summit-new-york-2027",
+    "name": "The AI Summit New York",
+    "city": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "start": "2027-12-08",
+    "end": "2027-12-09",
+    "tier": "major",
+    "topics": [
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://newyork.theaisummit.com/",
+    "v": 1
   }
 ]
