@@ -7076,5 +7076,24 @@
     "source": "manual",
     "url": "https://newyork.theaisummit.com/",
     "v": 1
+  },
+  {
+    "id": 705,
+    "slug": "ai-growth-summit-europe-2027",
+    "name": "AI Growth Summit Europe",
+    "city": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "start": "2027-05-24",
+    "end": "2027-05-26",
+    "tier": "notable",
+    "topics": [
+      "ai",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://founderpath.com/ai-growth-summit/europe/2027",
+    "v": 1
   }
 ]
