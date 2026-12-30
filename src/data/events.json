@@ -7095,5 +7095,42 @@
     "source": "manual",
     "url": "https://founderpath.com/ai-growth-summit/europe/2027",
     "v": 1
+  },
+  {
+    "id": 706,
+    "slug": "aws-reinvent-2027",
+    "name": "AWS re:Invent",
+    "city": "Las Vegas",
+    "country": "United States",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "start": "2027-11-29",
+    "end": "2027-12-03",
+    "tier": "mega",
+    "topics": [
+      "dev-eng",
+      "ai"
+    ],
+    "source": "manual",
+    "url": "https://aws.amazon.com/events/reinvent/",
+    "v": 1
+  },
+  {
+    "id": 707,
+    "slug": "fintech-meetup-europe-2027",
+    "name": "Fintech Meetup Europe",
+    "city": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "start": "2027-07-05",
+    "end": "2027-07-07",
+    "tier": "notable",
+    "topics": [
+      "fintech"
+    ],
+    "source": "manual",
+    "url": "https://europe.fintechmeetup.com/",
+    "v": 1
   }
 ]
