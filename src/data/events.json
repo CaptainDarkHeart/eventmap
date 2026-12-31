@@ -1450,24 +1450,6 @@
     "v": 1
   },
   {
-    "id": 321,
-    "slug": "40c3-chaos-communication-congress",
-    "name": "40C3 (Chaos Communication Congress)",
-    "city": "Hamburg",
-    "country": "Germany",
-    "lat": 53.5511,
-    "lng": 9.9937,
-    "start": "2026-12-27",
-    "end": "2026-12-30",
-    "tier": "major",
-    "topics": [
-      "security"
-    ],
-    "source": "techmeme",
-    "url": "https://events.ccc.de/en/congress/",
-    "v": 1
-  },
-  {
     "id": 323,
     "slug": "black-hat-usa-2027",
     "name": "Black Hat USA",
