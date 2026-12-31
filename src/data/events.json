@@ -7132,5 +7132,23 @@
     "source": "manual",
     "url": "https://europe.fintechmeetup.com/",
     "v": 1
+  },
+  {
+    "id": 708,
+    "slug": "it-sa-expo-congress-2027",
+    "name": "it-sa Expo&Congress",
+    "city": "Nuremberg",
+    "country": "Germany",
+    "lat": 49.4521,
+    "lng": 11.0767,
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "tier": "major",
+    "topics": [
+      "security"
+    ],
+    "source": "manual",
+    "url": "https://www.itsa365.de/en/it-sa-expo-congress/exhibition-info",
+    "v": 1
   }
 ]
