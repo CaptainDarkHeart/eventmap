@@ -7132,5 +7132,133 @@
     "source": "manual",
     "url": "https://www.itsa365.de/en/it-sa-expo-congress/exhibition-info",
     "v": 1
+  },
+  {
+    "id": 709,
+    "slug": "smart-city-expo-world-congress-2027",
+    "name": "Smart City Expo World Congress",
+    "city": "Barcelona",
+    "country": "Spain",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "start": "2027-11-02",
+    "end": "2027-11-04",
+    "tier": "mega",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "manual",
+    "url": "https://www.smartcityexpo.com/",
+    "v": 1
+  },
+  {
+    "id": 710,
+    "slug": "webit-2027",
+    "name": "Webit",
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "lat": 42.6977,
+    "lng": 23.3219,
+    "start": "2027-05-27",
+    "end": "2027-05-27",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.webit.org/",
+    "v": 1
+  },
+  {
+    "id": 711,
+    "slug": "startup-nights-2027",
+    "name": "Startup Nights",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "lat": 47.3769,
+    "lng": 8.5417,
+    "start": "2027-10-07",
+    "end": "2027-10-08",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.startup-nights.ch/",
+    "v": 1
+  },
+  {
+    "id": 712,
+    "slug": "oslo-innovation-week-2027",
+    "name": "Oslo Innovation Week",
+    "city": "Oslo",
+    "country": "Norway",
+    "lat": 59.9139,
+    "lng": 10.7522,
+    "start": "2027-10-25",
+    "end": "2027-10-28",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.oiw.no/",
+    "v": 1
+  },
+  {
+    "id": 713,
+    "slug": "switch-singapore-2027",
+    "name": "SWITCH (Singapore Week of Innovation and Technology)",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "start": "2027-11-02",
+    "end": "2027-11-04",
+    "tier": "major",
+    "topics": [
+      "startup-vc",
+      "general-tech"
+    ],
+    "source": "dealroom",
+    "url": "https://www.switchsg.org/",
+    "v": 1
+  },
+  {
+    "id": 714,
+    "slug": "wmf-we-make-future-2027",
+    "name": "WMF We Make Future",
+    "city": "Bologna",
+    "country": "Italy",
+    "lat": 44.4949,
+    "lng": 11.3426,
+    "start": "2027-06-10",
+    "end": "2027-06-12",
+    "tier": "major",
+    "topics": [
+      "general-tech"
+    ],
+    "source": "dealroom",
+    "url": "https://www.wemakefuture.it/",
+    "v": 1
+  },
+  {
+    "id": 715,
+    "slug": "0100-amsterdam-2027",
+    "name": "0100 Amsterdam",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "start": "2027-04-07",
+    "end": "2027-04-08",
+    "tier": "notable",
+    "topics": [
+      "startup-vc"
+    ],
+    "source": "dealroom",
+    "url": "https://www.0100conferences.com/",
+    "v": 1
   }
 ]
