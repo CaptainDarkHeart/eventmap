@@ -7260,5 +7260,42 @@
     "source": "dealroom",
     "url": "https://www.0100conferences.com/",
     "v": 1
+  },
+  {
+    "id": 716,
+    "slug": "codemash-2027",
+    "name": "CodeMash",
+    "city": "Sandusky",
+    "country": "United States",
+    "lat": 41.4489,
+    "lng": -82.708,
+    "start": "2027-01-12",
+    "end": "2027-01-15",
+    "tier": "notable",
+    "topics": [
+      "dev-eng"
+    ],
+    "source": "devevents",
+    "url": "https://codemash.org/",
+    "v": 1
+  },
+  {
+    "id": 717,
+    "slug": "fortune-brainstorm-tech-2027",
+    "name": "Fortune Brainstorm Tech",
+    "city": "Park City",
+    "country": "United States",
+    "lat": 40.6461,
+    "lng": -111.498,
+    "start": "2027-06-07",
+    "end": "2027-06-09",
+    "tier": "notable",
+    "topics": [
+      "general-tech",
+      "startup-vc"
+    ],
+    "source": "manual",
+    "url": "https://fortune.com/conferences/brainstorm-tech-2027",
+    "v": 1
   }
 ]
